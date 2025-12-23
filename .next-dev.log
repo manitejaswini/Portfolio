@@ -1,0 +1,100 @@
+
+> my-v0-project@0.1.0 dev
+> next dev --port 3000 --hostname 0.0.0.0
+
+  ▲ Next.js 14.2.16
+  - Local:        http://localhost:3000
+  - Network:      http://0.0.0.0:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.4s
+ ○ Compiling / ...
+ ✓ Compiled / in 4.4s (1457 modules)
+ GET / 200 in 4522ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 968ms (1477 modules)
+ GET /dashboard 200 in 1048ms
+ GET / 200 in 42ms
+ ✓ Compiled in 442ms (745 modules)
+ ✓ Compiled in 65ms (731 modules)
+ ✓ Compiled in 213ms (745 modules)
+ ✓ Compiled in 180ms (745 modules)
+ ✓ Compiled in 206ms (745 modules)
+ GET /dashboard 200 in 49ms
+ GET /dashboard 200 in 27ms
+ GET /dashboard 200 in 61ms
+ ✓ Compiled in 328ms (745 modules)
+ ✓ Compiled in 61ms (731 modules)
+ GET /dashboard 200 in 55ms
+ ✓ Compiled in 636ms (745 modules)
+ ✓ Compiled in 45ms (731 modules)
+ ✓ Compiled in 197ms (745 modules)
+ ✓ Compiled in 215ms (745 modules)
+ ✓ Compiled in 219ms (745 modules)
+ ✓ Compiled in 385ms (745 modules)
+ ✓ Compiled in 629ms (1443 modules)
+ ✓ Compiled in 87ms (724 modules)
+ ✓ Compiled in 524ms (733 modules)
+ ✓ Compiled in 34ms (719 modules)
+ ✓ Compiled in 1136ms (1457 modules)
+ ✓ Compiled in 49ms (719 modules)
+ ✓ Compiled in 65ms (724 modules)
+ ✓ Compiled in 199ms (733 modules)
+ ✓ Compiled in 398ms (740 modules)
+ ✓ Compiled in 247ms (731 modules)
+ ✓ Compiled in 350ms (744 modules)
+ ✓ Compiled in 123ms (735 modules)
+ ✓ Compiled in 323ms (748 modules)
+ ✓ Compiled in 91ms (739 modules)
+ ✓ Compiled in 261ms (751 modules)
+ ✓ Compiled in 94ms (742 modules)
+ ✓ Compiled in 206ms (751 modules)
+ ✓ Compiled in 135ms (742 modules)
+ ✓ Compiled in 484ms (756 modules)
+ ✓ Compiled in 184ms (747 modules)
+ ✓ Compiled in 284ms (756 modules)
+ ✓ Compiled in 238ms (756 modules)
+ ✓ Compiled in 269ms (756 modules)
+ ✓ Compiled in 324ms (758 modules)
+ ✓ Compiled in 147ms (749 modules)
+ ✓ Compiled in 455ms (758 modules)
+ ✓ Compiled in 563ms (1504 modules)
+ ✓ Compiled in 361ms (763 modules)
+ ✓ Compiled in 219ms (763 modules)
+ ✓ Compiled in 89ms (755 modules)
+ ✓ Compiled in 66ms (755 modules)
+ ✓ Compiled in 181ms (755 modules)
+ ✓ Compiled in 257ms (763 modules)
+ ✓ Compiled in 134ms (755 modules)
+ ✓ Compiled in 581ms (763 modules)
+ ✓ Compiled in 179ms (755 modules)
+ ✓ Compiled in 471ms (764 modules)
+ ✓ Compiled in 741ms (756 modules)
+ ✓ Compiled in 487ms (764 modules)
+ ✓ Compiled in 152ms (756 modules)
+ ✓ Compiled in 316ms (764 modules)
+ ✓ Compiled in 65ms (756 modules)
+ ✓ Compiled in 271ms (764 modules)
+ ✓ Compiled in 93ms (756 modules)
+ ✓ Compiled in 326ms (764 modules)
+ ✓ Compiled in 64ms (756 modules)
+ ✓ Compiled in 212ms (764 modules)
+ ✓ Compiled in 111ms (756 modules)
+ ✓ Compiled in 341ms (764 modules)
+ ✓ Compiled in 147ms (756 modules)
+ ✓ Compiled in 308ms (764 modules)
+ ✓ Compiled in 184ms (756 modules)
+ ✓ Compiled in 261ms (764 modules)
+ ✓ Compiled in 134ms (756 modules)
+ ✓ Compiled in 288ms (764 modules)
+ ✓ Compiled in 682ms (764 modules)
+ ✓ Compiled in 537ms (764 modules)
+ ✓ Compiled in 225ms (756 modules)
+ ✓ Compiled in 74ms (756 modules)
+ ✓ Compiled in 781ms (764 modules)
+ ✓ Compiled in 108ms (756 modules)
+ ✓ Compiled in 125ms (756 modules)
+ ✓ Compiled in 277ms (764 modules)
+ ✓ Compiled in 273ms (764 modules)
+ ✓ Compiled in 77ms (756 modules)
+[?25h

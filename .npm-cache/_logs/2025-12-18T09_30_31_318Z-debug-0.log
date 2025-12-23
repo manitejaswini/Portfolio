@@ -1,0 +1,18 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/maniteju/teju_portfolio/Portfolio/.npmrc
+5 silly config load:file:/Users/maniteju/.npmrc
+6 silly config load:file:/Users/maniteju/.npm-global/etc/npmrc
+7 verbose title npm run dev --port 3000 --hostname 0.0.0.0
+8 verbose argv "run" "dev" "--" "--port" "3000" "--hostname" "0.0.0.0"
+9 verbose logfile logs-max:10 dir:/Users/maniteju/teju_portfolio/Portfolio/.npm-cache/_logs/2025-12-18T09_30_31_318Z-
+10 verbose logfile /Users/maniteju/teju_portfolio/Portfolio/.npm-cache/_logs/2025-12-18T09_30_31_318Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd /Users/maniteju/teju_portfolio/Portfolio
+13 verbose os Darwin 25.1.0
+14 verbose node v22.14.0
+15 verbose npm  v10.9.2
+16 verbose exit 0
+17 info ok

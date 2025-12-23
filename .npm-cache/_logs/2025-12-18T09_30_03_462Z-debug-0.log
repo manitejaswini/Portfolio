@@ -1,0 +1,955 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/maniteju/teju_portfolio/Portfolio/.npmrc
+5 silly config load:file:/Users/maniteju/.npmrc
+6 silly config load:file:/Users/maniteju/.npm-global/etc/npmrc
+7 verbose title npm ci
+8 verbose argv "ci" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:/Users/maniteju/teju_portfolio/Portfolio/.npm-cache/_logs/2025-12-18T09_30_03_462Z-
+10 verbose logfile /Users/maniteju/teju_portfolio/Portfolio/.npm-cache/_logs/2025-12-18T09_30_03_462Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly idealTree buildDeps
+14 silly reify moves {}
+15 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-wasm32-wasi
+16 silly reify mark deleted [
+16 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-wasm32-wasi'
+16 silly reify ]
+17 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-win32-x64-msvc
+18 silly reify mark deleted [
+18 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-win32-x64-msvc'
+18 silly reify ]
+19 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-win32-arm64-msvc
+20 silly reify mark deleted [
+20 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-win32-arm64-msvc'
+20 silly reify ]
+21 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-linux-x64-musl
+22 silly reify mark deleted [
+22 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-linux-x64-musl'
+22 silly reify ]
+23 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-linux-x64-gnu
+24 silly reify mark deleted [
+24 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-linux-x64-gnu'
+24 silly reify ]
+25 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-linux-arm64-musl
+26 silly reify mark deleted [
+26 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-linux-arm64-musl'
+26 silly reify ]
+27 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-linux-arm64-gnu
+28 silly reify mark deleted [
+28 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-linux-arm64-gnu'
+28 silly reify ]
+29 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-linux-arm-gnueabihf
+30 silly reify mark deleted [
+30 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-linux-arm-gnueabihf'
+30 silly reify ]
+31 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-freebsd-x64
+32 silly reify mark deleted [
+32 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-freebsd-x64'
+32 silly reify ]
+33 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-darwin-x64
+34 silly reify mark deleted [
+34 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/lightningcss-darwin-x64'
+34 silly reify ]
+35 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-win32-x64-msvc
+36 silly reify mark deleted [
+36 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-win32-x64-msvc'
+36 silly reify ]
+37 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-win32-arm64-msvc
+38 silly reify mark deleted [
+38 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-win32-arm64-msvc'
+38 silly reify ]
+39 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-linux-x64-musl
+40 silly reify mark deleted [
+40 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-linux-x64-musl'
+40 silly reify ]
+41 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-linux-x64-gnu
+42 silly reify mark deleted [
+42 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-linux-x64-gnu'
+42 silly reify ]
+43 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-linux-arm64-musl
+44 silly reify mark deleted [
+44 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-linux-arm64-musl'
+44 silly reify ]
+45 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-linux-arm64-gnu
+46 silly reify mark deleted [
+46 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-linux-arm64-gnu'
+46 silly reify ]
+47 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-linux-arm-gnueabihf
+48 silly reify mark deleted [
+48 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-linux-arm-gnueabihf'
+48 silly reify ]
+49 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-freebsd-x64
+50 silly reify mark deleted [
+50 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-freebsd-x64'
+50 silly reify ]
+51 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-darwin-x64
+52 silly reify mark deleted [
+52 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-darwin-x64'
+52 silly reify ]
+53 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-android-arm64
+54 silly reify mark deleted [
+54 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@tailwindcss/oxide-android-arm64'
+54 silly reify ]
+55 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-win32-x64-msvc
+56 silly reify mark deleted [
+56 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-win32-x64-msvc'
+56 silly reify ]
+57 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-win32-ia32-msvc
+58 silly reify mark deleted [
+58 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-win32-ia32-msvc'
+58 silly reify ]
+59 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-win32-arm64-msvc
+60 silly reify mark deleted [
+60 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-win32-arm64-msvc'
+60 silly reify ]
+61 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-linux-x64-musl
+62 silly reify mark deleted [
+62 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-linux-x64-musl'
+62 silly reify ]
+63 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-linux-x64-gnu
+64 silly reify mark deleted [
+64 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-linux-x64-gnu'
+64 silly reify ]
+65 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-linux-arm64-musl
+66 silly reify mark deleted [
+66 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-linux-arm64-musl'
+66 silly reify ]
+67 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-linux-arm64-gnu
+68 silly reify mark deleted [
+68 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-linux-arm64-gnu'
+68 silly reify ]
+69 verbose reify failed optional dependency /Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-darwin-x64
+70 silly reify mark deleted [
+70 silly reify   '/Users/maniteju/teju_portfolio/Portfolio/node_modules/@next/swc-darwin-x64'
+70 silly reify ]
+71 http cache zod@https://registry.npmjs.org/zod/-/zod-3.25.67.tgz 1ms (cache hit)
+72 http cache use-sync-external-store@https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.5.0.tgz 0ms (cache hit)
+73 http cache use-sidecar@https://registry.npmjs.org/use-sidecar/-/use-sidecar-1.1.3.tgz 0ms (cache hit)
+74 http cache use-callback-ref@https://registry.npmjs.org/use-callback-ref/-/use-callback-ref-1.3.3.tgz 0ms (cache hit)
+75 http cache undici-types@https://registry.npmjs.org/undici-types/-/undici-types-6.21.0.tgz 0ms (cache hit)
+76 http cache typescript@https://registry.npmjs.org/typescript/-/typescript-5.9.2.tgz 0ms (cache hit)
+77 http cache victory-vendor@https://registry.npmjs.org/victory-vendor/-/victory-vendor-36.9.2.tgz 0ms (cache hit)
+78 http cache tw-animate-css@https://registry.npmjs.org/tw-animate-css/-/tw-animate-css-1.3.3.tgz 0ms (cache hit)
+79 http cache yallist@https://registry.npmjs.org/yallist/-/yallist-5.0.0.tgz 0ms (cache hit)
+80 http cache update-browserslist-db@https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.1.3.tgz 0ms (cache hit)
+81 http cache vaul@https://registry.npmjs.org/vaul/-/vaul-0.9.9.tgz 0ms (cache hit)
+82 http cache tapable@https://registry.npmjs.org/tapable/-/tapable-2.2.3.tgz 0ms (cache hit)
+83 http cache tiny-invariant@https://registry.npmjs.org/tiny-invariant/-/tiny-invariant-1.3.3.tgz 0ms (cache hit)
+84 http cache tslib@https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz 0ms (cache hit)
+85 http cache tar@https://registry.npmjs.org/tar/-/tar-7.4.3.tgz 0ms (cache hit)
+86 http cache styled-jsx@https://registry.npmjs.org/styled-jsx/-/styled-jsx-5.1.1.tgz 0ms (cache hit)
+87 http cache tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.1.13.tgz 0ms (cache hit)
+88 http cache tailwind-merge@https://registry.npmjs.org/tailwind-merge/-/tailwind-merge-2.6.0.tgz 0ms (cache hit)
+89 http cache streamsearch@https://registry.npmjs.org/streamsearch/-/streamsearch-1.1.0.tgz 0ms (cache hit)
+90 http cache sonner@https://registry.npmjs.org/sonner/-/sonner-1.7.4.tgz 0ms (cache hit)
+91 http cache tailwindcss-animate@https://registry.npmjs.org/tailwindcss-animate/-/tailwindcss-animate-1.0.7.tgz 0ms (cache hit)
+92 http cache server-only@https://registry.npmjs.org/server-only/-/server-only-0.0.1.tgz 0ms (cache hit)
+93 http cache recharts-scale@https://registry.npmjs.org/recharts-scale/-/recharts-scale-0.4.5.tgz 0ms (cache hit)
+94 http cache react-resizable-panels@https://registry.npmjs.org/react-resizable-panels/-/react-resizable-panels-2.1.9.tgz 0ms (cache hit)
+95 http cache source-map-js@https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz 0ms (cache hit)
+96 http cache react-smooth@https://registry.npmjs.org/react-smooth/-/react-smooth-4.0.4.tgz 0ms (cache hit)
+97 http cache scheduler@https://registry.npmjs.org/scheduler/-/scheduler-0.23.2.tgz 0ms (cache hit)
+98 http cache react-remove-scroll@https://registry.npmjs.org/react-remove-scroll/-/react-remove-scroll-2.7.1.tgz 0ms (cache hit)
+99 http cache react-is@https://registry.npmjs.org/react-is/-/react-is-18.3.1.tgz 0ms (cache hit)
+100 http cache recharts@https://registry.npmjs.org/recharts/-/recharts-2.15.4.tgz 0ms (cache hit)
+101 http cache react-style-singleton@https://registry.npmjs.org/react-style-singleton/-/react-style-singleton-2.2.3.tgz 0ms (cache hit)
+102 http cache react-dom@https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz 0ms (cache hit)
+103 http cache react-day-picker@https://registry.npmjs.org/react-day-picker/-/react-day-picker-9.8.0.tgz 0ms (cache hit)
+104 http cache postcss-value-parser@https://registry.npmjs.org/postcss-value-parser/-/postcss-value-parser-4.2.0.tgz 0ms (cache hit)
+105 http cache react-hook-form@https://registry.npmjs.org/react-hook-form/-/react-hook-form-7.62.0.tgz 0ms (cache hit)
+106 http cache postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.6.tgz 0ms (cache hit)
+107 http cache react-remove-scroll-bar@https://registry.npmjs.org/react-remove-scroll-bar/-/react-remove-scroll-bar-2.3.8.tgz 0ms (cache hit)
+108 http cache react@https://registry.npmjs.org/react/-/react-18.3.1.tgz 0ms (cache hit)
+109 http cache prop-types@https://registry.npmjs.org/prop-types/-/prop-types-15.8.1.tgz 0ms (cache hit)
+110 http cache normalize-range@https://registry.npmjs.org/normalize-range/-/normalize-range-0.1.2.tgz 0ms (cache hit)
+111 http cache nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz 0ms (cache hit)
+112 http cache react-transition-group@https://registry.npmjs.org/react-transition-group/-/react-transition-group-4.4.5.tgz 0ms (cache hit)
+113 http cache node-releases@https://registry.npmjs.org/node-releases/-/node-releases-2.0.20.tgz 0ms (cache hit)
+114 http cache motion-utils@https://registry.npmjs.org/motion-utils/-/motion-utils-12.23.6.tgz 0ms (cache hit)
+115 http cache object-assign@https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz 0ms (cache hit)
+116 http cache mkdirp@https://registry.npmjs.org/mkdirp/-/mkdirp-3.0.1.tgz 0ms (cache hit)
+117 http cache picocolors@https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz 0ms (cache hit)
+118 http cache lucide-react@https://registry.npmjs.org/lucide-react/-/lucide-react-0.454.0.tgz 0ms (cache hit)
+119 http cache next@https://registry.npmjs.org/next/-/next-14.2.16.tgz 0ms (cache hit)
+120 http cache motion-dom@https://registry.npmjs.org/motion-dom/-/motion-dom-12.23.12.tgz 0ms (cache hit)
+121 http cache magic-string@https://registry.npmjs.org/magic-string/-/magic-string-0.30.19.tgz 0ms (cache hit)
+122 http cache lodash@https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz 0ms (cache hit)
+123 http cache minipass@https://registry.npmjs.org/minipass/-/minipass-7.1.2.tgz 0ms (cache hit)
+124 http cache loose-envify@https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz 0ms (cache hit)
+125 http cache next-themes@https://registry.npmjs.org/next-themes/-/next-themes-0.4.6.tgz 0ms (cache hit)
+126 http cache lightningcss-darwin-arm64@https://registry.npmjs.org/lightningcss-darwin-arm64/-/lightningcss-darwin-arm64-1.30.1.tgz 0ms (cache hit)
+127 http cache lightningcss@https://registry.npmjs.org/lightningcss/-/lightningcss-1.30.1.tgz 0ms (cache hit)
+128 http cache jiti@https://registry.npmjs.org/jiti/-/jiti-2.5.1.tgz 0ms (cache hit)
+129 http cache minizlib@https://registry.npmjs.org/minizlib/-/minizlib-3.0.2.tgz 0ms (cache hit)
+130 http cache js-tokens@https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz 0ms (cache hit)
+131 http cache internmap@https://registry.npmjs.org/internmap/-/internmap-2.0.3.tgz 0ms (cache hit)
+132 http cache get-nonce@https://registry.npmjs.org/get-nonce/-/get-nonce-1.0.1.tgz 0ms (cache hit)
+133 http cache framer-motion@https://registry.npmjs.org/framer-motion/-/framer-motion-12.23.12.tgz 0ms (cache hit)
+134 http cache fraction.js@https://registry.npmjs.org/fraction.js/-/fraction.js-4.3.7.tgz 0ms (cache hit)
+135 http cache escalade@https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz 0ms (cache hit)
+136 http cache input-otp@https://registry.npmjs.org/input-otp/-/input-otp-1.4.1.tgz 0ms (cache hit)
+137 http cache fast-equals@https://registry.npmjs.org/fast-equals/-/fast-equals-5.2.2.tgz 0ms (cache hit)
+138 http cache graceful-fs@https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz 0ms (cache hit)
+139 http cache enhanced-resolve@https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.18.3.tgz 0ms (cache hit)
+140 http cache embla-carousel-reactive-utils@https://registry.npmjs.org/embla-carousel-reactive-utils/-/embla-carousel-reactive-utils-8.5.1.tgz 0ms (cache hit)
+141 http cache embla-carousel@https://registry.npmjs.org/embla-carousel/-/embla-carousel-8.5.1.tgz 0ms (cache hit)
+142 http cache electron-to-chromium@https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.214.tgz 0ms (cache hit)
+143 http cache dom-helpers@https://registry.npmjs.org/dom-helpers/-/dom-helpers-5.2.1.tgz 0ms (cache hit)
+144 http cache eventemitter3@https://registry.npmjs.org/eventemitter3/-/eventemitter3-4.0.7.tgz 0ms (cache hit)
+145 http cache detect-node-es@https://registry.npmjs.org/detect-node-es/-/detect-node-es-1.1.0.tgz 0ms (cache hit)
+146 http cache date-fns-jalali@https://registry.npmjs.org/date-fns-jalali/-/date-fns-jalali-4.1.0-0.tgz 0ms (cache hit)
+147 http cache geist@https://registry.npmjs.org/geist/-/geist-1.5.1.tgz 0ms (cache hit)
+148 http cache detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.0.4.tgz 0ms (cache hit)
+149 http cache embla-carousel-react@https://registry.npmjs.org/embla-carousel-react/-/embla-carousel-react-8.5.1.tgz 0ms (cache hit)
+150 http cache d3-time-format@https://registry.npmjs.org/d3-time-format/-/d3-time-format-4.1.0.tgz 0ms (cache hit)
+151 http cache d3-timer@https://registry.npmjs.org/d3-timer/-/d3-timer-3.0.1.tgz 0ms (cache hit)
+152 http cache date-fns@https://registry.npmjs.org/date-fns/-/date-fns-4.1.0.tgz 0ms (cache hit)
+153 http cache d3-time@https://registry.npmjs.org/d3-time/-/d3-time-3.1.0.tgz 0ms (cache hit)
+154 http cache d3-scale@https://registry.npmjs.org/d3-scale/-/d3-scale-4.0.2.tgz 0ms (cache hit)
+155 http cache d3-format@https://registry.npmjs.org/d3-format/-/d3-format-3.1.0.tgz 0ms (cache hit)
+156 http cache d3-shape@https://registry.npmjs.org/d3-shape/-/d3-shape-3.2.0.tgz 0ms (cache hit)
+157 http cache decimal.js-light@https://registry.npmjs.org/decimal.js-light/-/decimal.js-light-2.5.1.tgz 0ms (cache hit)
+158 http cache d3-ease@https://registry.npmjs.org/d3-ease/-/d3-ease-3.0.1.tgz 0ms (cache hit)
+159 http cache d3-color@https://registry.npmjs.org/d3-color/-/d3-color-3.1.0.tgz 0ms (cache hit)
+160 http cache d3-array@https://registry.npmjs.org/d3-array/-/d3-array-3.2.4.tgz 0ms (cache hit)
+161 http cache d3-interpolate@https://registry.npmjs.org/d3-interpolate/-/d3-interpolate-3.0.1.tgz 0ms (cache hit)
+162 http cache csstype@https://registry.npmjs.org/csstype/-/csstype-3.1.3.tgz 0ms (cache hit)
+163 http cache client-only@https://registry.npmjs.org/client-only/-/client-only-0.0.1.tgz 0ms (cache hit)
+164 http cache d3-path@https://registry.npmjs.org/d3-path/-/d3-path-3.1.0.tgz 0ms (cache hit)
+165 http cache class-variance-authority@https://registry.npmjs.org/class-variance-authority/-/class-variance-authority-0.7.1.tgz 0ms (cache hit)
+166 http cache clsx@https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz 0ms (cache hit)
+167 http cache caniuse-lite@https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001741.tgz 0ms (cache hit)
+168 http cache browserslist@https://registry.npmjs.org/browserslist/-/browserslist-4.25.4.tgz 0ms (cache hit)
+169 http cache chownr@https://registry.npmjs.org/chownr/-/chownr-3.0.0.tgz 0ms (cache hit)
+170 http cache cmdk@https://registry.npmjs.org/cmdk/-/cmdk-1.0.4.tgz 0ms (cache hit)
+171 http cache aria-hidden@https://registry.npmjs.org/aria-hidden/-/aria-hidden-1.2.6.tgz 0ms (cache hit)
+172 http cache autoprefixer@https://registry.npmjs.org/autoprefixer/-/autoprefixer-10.4.21.tgz 0ms (cache hit)
+173 http cache busboy@https://registry.npmjs.org/busboy/-/busboy-1.6.0.tgz 0ms (cache hit)
+174 http cache @types/react@https://registry.npmjs.org/@types/react/-/react-18.3.24.tgz 0ms (cache hit)
+175 http cache @types/prop-types@https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.15.tgz 0ms (cache hit)
+176 http cache @types/d3-time@https://registry.npmjs.org/@types/d3-time/-/d3-time-3.0.4.tgz 0ms (cache hit)
+177 http cache @types/d3-timer@https://registry.npmjs.org/@types/d3-timer/-/d3-timer-3.0.2.tgz 0ms (cache hit)
+178 http cache @types/d3-path@https://registry.npmjs.org/@types/d3-path/-/d3-path-3.1.1.tgz 0ms (cache hit)
+179 http cache @types/d3-shape@https://registry.npmjs.org/@types/d3-shape/-/d3-shape-3.1.7.tgz 0ms (cache hit)
+180 http cache @types/react-dom@https://registry.npmjs.org/@types/react-dom/-/react-dom-18.3.7.tgz 0ms (cache hit)
+181 http cache @types/d3-interpolate@https://registry.npmjs.org/@types/d3-interpolate/-/d3-interpolate-3.0.4.tgz 0ms (cache hit)
+182 http cache @types/node@https://registry.npmjs.org/@types/node/-/node-22.18.1.tgz 0ms (cache hit)
+183 http cache @types/d3-ease@https://registry.npmjs.org/@types/d3-ease/-/d3-ease-3.0.2.tgz 0ms (cache hit)
+184 http cache @types/d3-color@https://registry.npmjs.org/@types/d3-color/-/d3-color-3.1.3.tgz 0ms (cache hit)
+185 http cache @tailwindcss/oxide@https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.1.13.tgz 0ms (cache hit)
+186 http cache @tailwindcss/postcss@https://registry.npmjs.org/@tailwindcss/postcss/-/postcss-4.1.13.tgz 0ms (cache hit)
+187 http cache @tailwindcss/node@https://registry.npmjs.org/@tailwindcss/node/-/node-4.1.13.tgz 0ms (cache hit)
+188 http cache @types/d3-scale@https://registry.npmjs.org/@types/d3-scale/-/d3-scale-4.0.9.tgz 0ms (cache hit)
+189 http cache @tailwindcss/oxide-darwin-arm64@https://registry.npmjs.org/@tailwindcss/oxide-darwin-arm64/-/oxide-darwin-arm64-4.1.13.tgz 0ms (cache hit)
+190 http cache @swc/helpers@https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.5.tgz 0ms (cache hit)
+191 http cache @types/d3-array@https://registry.npmjs.org/@types/d3-array/-/d3-array-3.2.1.tgz 0ms (cache hit)
+192 http cache @swc/counter@https://registry.npmjs.org/@swc/counter/-/counter-0.1.3.tgz 0ms (cache hit)
+193 http cache @radix-ui/react-use-rect@https://registry.npmjs.org/@radix-ui/react-use-rect/-/react-use-rect-1.1.0.tgz 0ms (cache hit)
+194 http cache @vercel/analytics@https://registry.npmjs.org/@vercel/analytics/-/analytics-1.3.1.tgz 0ms (cache hit)
+195 http cache @radix-ui/react-use-size@https://registry.npmjs.org/@radix-ui/react-use-size/-/react-use-size-1.1.0.tgz 0ms (cache hit)
+196 http cache @radix-ui/react-use-layout-effect@https://registry.npmjs.org/@radix-ui/react-use-layout-effect/-/react-use-layout-effect-1.1.0.tgz 0ms (cache hit)
+197 http cache @radix-ui/react-visually-hidden@https://registry.npmjs.org/@radix-ui/react-visually-hidden/-/react-visually-hidden-1.1.1.tgz 0ms (cache hit)
+198 http cache @radix-ui/react-use-controllable-state@https://registry.npmjs.org/@radix-ui/react-use-controllable-state/-/react-use-controllable-state-1.1.0.tgz 0ms (cache hit)
+199 http cache @radix-ui/react-use-callback-ref@https://registry.npmjs.org/@radix-ui/react-use-callback-ref/-/react-use-callback-ref-1.1.0.tgz 0ms (cache hit)
+200 http cache @radix-ui/react-use-escape-keydown@https://registry.npmjs.org/@radix-ui/react-use-escape-keydown/-/react-use-escape-keydown-1.1.0.tgz 0ms (cache hit)
+201 http cache @radix-ui/react-tooltip@https://registry.npmjs.org/@radix-ui/react-tooltip/-/react-tooltip-1.1.6.tgz 0ms (cache hit)
+202 http cache @radix-ui/react-toggle@https://registry.npmjs.org/@radix-ui/react-toggle/-/react-toggle-1.1.1.tgz 0ms (cache hit)
+203 http cache @radix-ui/react-use-previous@https://registry.npmjs.org/@radix-ui/react-use-previous/-/react-use-previous-1.1.0.tgz 0ms (cache hit)
+204 http cache @radix-ui/react-toast@https://registry.npmjs.org/@radix-ui/react-toast/-/react-toast-1.2.4.tgz 0ms (cache hit)
+205 http cache @radix-ui/rect@https://registry.npmjs.org/@radix-ui/rect/-/rect-1.1.0.tgz 0ms (cache hit)
+206 http cache @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.1.1.tgz 0ms (cache hit)
+207 http cache @radix-ui/react-toggle-group@https://registry.npmjs.org/@radix-ui/react-toggle-group/-/react-toggle-group-1.1.1.tgz 0ms (cache hit)
+208 http cache @radix-ui/react-slider@https://registry.npmjs.org/@radix-ui/react-slider/-/react-slider-1.2.2.tgz 0ms (cache hit)
+209 http cache @radix-ui/react-separator@https://registry.npmjs.org/@radix-ui/react-separator/-/react-separator-1.1.1.tgz 0ms (cache hit)
+210 http cache @radix-ui/react-select@https://registry.npmjs.org/@radix-ui/react-select/-/react-select-2.1.4.tgz 0ms (cache hit)
+211 http cache @radix-ui/react-switch@https://registry.npmjs.org/@radix-ui/react-switch/-/react-switch-1.1.2.tgz 0ms (cache hit)
+212 http cache @radix-ui/react-roving-focus@https://registry.npmjs.org/@radix-ui/react-roving-focus/-/react-roving-focus-1.1.1.tgz 0ms (cache hit)
+213 http cache @radix-ui/react-radio-group@https://registry.npmjs.org/@radix-ui/react-radio-group/-/react-radio-group-1.2.2.tgz 0ms (cache hit)
+214 http cache @radix-ui/react-tabs@https://registry.npmjs.org/@radix-ui/react-tabs/-/react-tabs-1.1.2.tgz 0ms (cache hit)
+215 http cache @radix-ui/react-progress@https://registry.npmjs.org/@radix-ui/react-progress/-/react-progress-1.1.1.tgz 0ms (cache hit)
+216 http cache @radix-ui/react-primitive@https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.0.1.tgz 0ms (cache hit)
+217 http cache @radix-ui/react-presence@https://registry.npmjs.org/@radix-ui/react-presence/-/react-presence-1.1.2.tgz 0ms (cache hit)
+218 http cache @radix-ui/react-popper@https://registry.npmjs.org/@radix-ui/react-popper/-/react-popper-1.2.1.tgz 0ms (cache hit)
+219 http cache @radix-ui/react-popover@https://registry.npmjs.org/@radix-ui/react-popover/-/react-popover-1.1.4.tgz 0ms (cache hit)
+220 http cache @radix-ui/react-menubar@https://registry.npmjs.org/@radix-ui/react-menubar/-/react-menubar-1.1.4.tgz 0ms (cache hit)
+221 http cache @radix-ui/react-navigation-menu@https://registry.npmjs.org/@radix-ui/react-navigation-menu/-/react-navigation-menu-1.2.3.tgz 0ms (cache hit)
+222 http cache @radix-ui/react-label@https://registry.npmjs.org/@radix-ui/react-label/-/react-label-2.1.1.tgz 0ms (cache hit)
+223 http cache @radix-ui/react-menu@https://registry.npmjs.org/@radix-ui/react-menu/-/react-menu-2.1.4.tgz 0ms (cache hit)
+224 http cache @radix-ui/react-id@https://registry.npmjs.org/@radix-ui/react-id/-/react-id-1.1.0.tgz 0ms (cache hit)
+225 http cache @radix-ui/react-hover-card@https://registry.npmjs.org/@radix-ui/react-hover-card/-/react-hover-card-1.1.4.tgz 0ms (cache hit)
+226 http cache @radix-ui/react-scroll-area@https://registry.npmjs.org/@radix-ui/react-scroll-area/-/react-scroll-area-1.2.2.tgz 0ms (cache hit)
+227 http cache @radix-ui/react-focus-scope@https://registry.npmjs.org/@radix-ui/react-focus-scope/-/react-focus-scope-1.1.1.tgz 0ms (cache hit)
+228 http cache @radix-ui/react-focus-guards@https://registry.npmjs.org/@radix-ui/react-focus-guards/-/react-focus-guards-1.1.1.tgz 0ms (cache hit)
+229 http cache @radix-ui/react-portal@https://registry.npmjs.org/@radix-ui/react-portal/-/react-portal-1.1.3.tgz 0ms (cache hit)
+230 http cache @radix-ui/react-dropdown-menu@https://registry.npmjs.org/@radix-ui/react-dropdown-menu/-/react-dropdown-menu-2.1.4.tgz 0ms (cache hit)
+231 http cache @radix-ui/react-context@https://registry.npmjs.org/@radix-ui/react-context/-/react-context-1.1.1.tgz 0ms (cache hit)
+232 http cache @radix-ui/react-dismissable-layer@https://registry.npmjs.org/@radix-ui/react-dismissable-layer/-/react-dismissable-layer-1.1.3.tgz 0ms (cache hit)
+233 http cache @radix-ui/react-dialog@https://registry.npmjs.org/@radix-ui/react-dialog/-/react-dialog-1.1.4.tgz 0ms (cache hit)
+234 http cache @radix-ui/react-compose-refs@https://registry.npmjs.org/@radix-ui/react-compose-refs/-/react-compose-refs-1.1.1.tgz 0ms (cache hit)
+235 http cache @radix-ui/react-direction@https://registry.npmjs.org/@radix-ui/react-direction/-/react-direction-1.1.0.tgz 0ms (cache hit)
+236 http cache @radix-ui/react-collection@https://registry.npmjs.org/@radix-ui/react-collection/-/react-collection-1.1.1.tgz 0ms (cache hit)
+237 http cache @radix-ui/react-context-menu@https://registry.npmjs.org/@radix-ui/react-context-menu/-/react-context-menu-2.2.4.tgz 0ms (cache hit)
+238 http cache @radix-ui/react-collapsible@https://registry.npmjs.org/@radix-ui/react-collapsible/-/react-collapsible-1.1.2.tgz 0ms (cache hit)
+239 http cache @radix-ui/react-avatar@https://registry.npmjs.org/@radix-ui/react-avatar/-/react-avatar-1.1.2.tgz 0ms (cache hit)
+240 http cache @radix-ui/react-arrow@https://registry.npmjs.org/@radix-ui/react-arrow/-/react-arrow-1.1.1.tgz 0ms (cache hit)
+241 http cache @radix-ui/react-checkbox@https://registry.npmjs.org/@radix-ui/react-checkbox/-/react-checkbox-1.1.3.tgz 0ms (cache hit)
+242 http cache @radix-ui/react-alert-dialog@https://registry.npmjs.org/@radix-ui/react-alert-dialog/-/react-alert-dialog-1.1.4.tgz 0ms (cache hit)
+243 http cache @radix-ui/react-accordion@https://registry.npmjs.org/@radix-ui/react-accordion/-/react-accordion-1.2.2.tgz 0ms (cache hit)
+244 http cache @radix-ui/primitive@https://registry.npmjs.org/@radix-ui/primitive/-/primitive-1.1.1.tgz 0ms (cache hit)
+245 http cache @paper-design/shaders-react@https://registry.npmjs.org/@paper-design/shaders-react/-/shaders-react-0.0.47.tgz 0ms (cache hit)
+246 http cache @next/swc-darwin-arm64@https://registry.npmjs.org/@next/swc-darwin-arm64/-/swc-darwin-arm64-14.2.16.tgz 0ms (cache hit)
+247 http cache @paper-design/shaders@https://registry.npmjs.org/@paper-design/shaders/-/shaders-0.0.47.tgz 0ms (cache hit)
+248 http cache @next/env@https://registry.npmjs.org/@next/env/-/env-14.2.16.tgz 0ms (cache hit)
+249 http cache @radix-ui/react-aspect-ratio@https://registry.npmjs.org/@radix-ui/react-aspect-ratio/-/react-aspect-ratio-1.1.1.tgz 0ms (cache hit)
+250 http cache @jridgewell/trace-mapping@https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.30.tgz 0ms (cache hit)
+251 http cache @jridgewell/sourcemap-codec@https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz 0ms (cache hit)
+252 http cache @jridgewell/resolve-uri@https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz 0ms (cache hit)
+253 http cache @jridgewell/remapping@https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz 0ms (cache hit)
+254 http cache @isaacs/fs-minipass@https://registry.npmjs.org/@isaacs/fs-minipass/-/fs-minipass-4.0.1.tgz 0ms (cache hit)
+255 http cache @jridgewell/gen-mapping@https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz 0ms (cache hit)
+256 http cache @floating-ui/utils@https://registry.npmjs.org/@floating-ui/utils/-/utils-0.2.10.tgz 0ms (cache hit)
+257 http cache @hookform/resolvers@https://registry.npmjs.org/@hookform/resolvers/-/resolvers-3.10.0.tgz 0ms (cache hit)
+258 http cache @floating-ui/react-dom@https://registry.npmjs.org/@floating-ui/react-dom/-/react-dom-2.1.6.tgz 0ms (cache hit)
+259 http cache @radix-ui/number@https://registry.npmjs.org/@radix-ui/number/-/number-1.1.0.tgz 0ms (cache hit)
+260 http cache @floating-ui/core@https://registry.npmjs.org/@floating-ui/core/-/core-1.7.3.tgz 0ms (cache hit)
+261 http cache @emotion/memoize@https://registry.npmjs.org/@emotion/memoize/-/memoize-0.9.0.tgz 0ms (cache hit)
+262 http cache @date-fns/tz@https://registry.npmjs.org/@date-fns/tz/-/tz-1.2.0.tgz 0ms (cache hit)
+263 http cache @emotion/is-prop-valid@https://registry.npmjs.org/@emotion/is-prop-valid/-/is-prop-valid-1.4.0.tgz 0ms (cache hit)
+264 http cache react-is@https://registry.npmjs.org/react-is/-/react-is-16.13.1.tgz 0ms (cache hit)
+265 http cache @alloc/quick-lru@https://registry.npmjs.org/@alloc/quick-lru/-/quick-lru-5.2.0.tgz 0ms (cache hit)
+266 http cache postcss@https://registry.npmjs.org/postcss/-/postcss-8.4.31.tgz 0ms (cache hit)
+267 http cache @floating-ui/dom@https://registry.npmjs.org/@floating-ui/dom/-/dom-1.7.4.tgz 0ms (cache hit)
+268 http cache @babel/runtime@https://registry.npmjs.org/@babel/runtime/-/runtime-7.28.4.tgz 0ms (cache hit)
+269 silly tarball no local data for zod@https://registry.npmjs.org/zod/-/zod-3.25.67.tgz. Extracting by manifest.
+270 silly tarball no local data for use-sync-external-store@https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.5.0.tgz. Extracting by manifest.
+271 silly tarball no local data for use-sidecar@https://registry.npmjs.org/use-sidecar/-/use-sidecar-1.1.3.tgz. Extracting by manifest.
+272 silly tarball no local data for use-callback-ref@https://registry.npmjs.org/use-callback-ref/-/use-callback-ref-1.3.3.tgz. Extracting by manifest.
+273 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-6.21.0.tgz. Extracting by manifest.
+274 silly tarball no local data for typescript@https://registry.npmjs.org/typescript/-/typescript-5.9.2.tgz. Extracting by manifest.
+275 silly tarball no local data for victory-vendor@https://registry.npmjs.org/victory-vendor/-/victory-vendor-36.9.2.tgz. Extracting by manifest.
+276 silly tarball no local data for tw-animate-css@https://registry.npmjs.org/tw-animate-css/-/tw-animate-css-1.3.3.tgz. Extracting by manifest.
+277 silly tarball no local data for yallist@https://registry.npmjs.org/yallist/-/yallist-5.0.0.tgz. Extracting by manifest.
+278 silly tarball no local data for update-browserslist-db@https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.1.3.tgz. Extracting by manifest.
+279 silly tarball no local data for vaul@https://registry.npmjs.org/vaul/-/vaul-0.9.9.tgz. Extracting by manifest.
+280 silly tarball no local data for tapable@https://registry.npmjs.org/tapable/-/tapable-2.2.3.tgz. Extracting by manifest.
+281 silly tarball no local data for tiny-invariant@https://registry.npmjs.org/tiny-invariant/-/tiny-invariant-1.3.3.tgz. Extracting by manifest.
+282 silly tarball no local data for tslib@https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz. Extracting by manifest.
+283 silly tarball no local data for tar@https://registry.npmjs.org/tar/-/tar-7.4.3.tgz. Extracting by manifest.
+284 silly tarball no local data for styled-jsx@https://registry.npmjs.org/styled-jsx/-/styled-jsx-5.1.1.tgz. Extracting by manifest.
+285 silly tarball no local data for tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.1.13.tgz. Extracting by manifest.
+286 silly tarball no local data for tailwind-merge@https://registry.npmjs.org/tailwind-merge/-/tailwind-merge-2.6.0.tgz. Extracting by manifest.
+287 silly tarball no local data for streamsearch@https://registry.npmjs.org/streamsearch/-/streamsearch-1.1.0.tgz. Extracting by manifest.
+288 silly tarball no local data for sonner@https://registry.npmjs.org/sonner/-/sonner-1.7.4.tgz. Extracting by manifest.
+289 silly tarball no local data for tailwindcss-animate@https://registry.npmjs.org/tailwindcss-animate/-/tailwindcss-animate-1.0.7.tgz. Extracting by manifest.
+290 silly tarball no local data for server-only@https://registry.npmjs.org/server-only/-/server-only-0.0.1.tgz. Extracting by manifest.
+291 silly tarball no local data for recharts-scale@https://registry.npmjs.org/recharts-scale/-/recharts-scale-0.4.5.tgz. Extracting by manifest.
+292 silly tarball no local data for react-resizable-panels@https://registry.npmjs.org/react-resizable-panels/-/react-resizable-panels-2.1.9.tgz. Extracting by manifest.
+293 silly tarball no local data for source-map-js@https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz. Extracting by manifest.
+294 silly tarball no local data for react-smooth@https://registry.npmjs.org/react-smooth/-/react-smooth-4.0.4.tgz. Extracting by manifest.
+295 silly tarball no local data for scheduler@https://registry.npmjs.org/scheduler/-/scheduler-0.23.2.tgz. Extracting by manifest.
+296 silly tarball no local data for react-remove-scroll@https://registry.npmjs.org/react-remove-scroll/-/react-remove-scroll-2.7.1.tgz. Extracting by manifest.
+297 silly tarball no local data for react-is@https://registry.npmjs.org/react-is/-/react-is-18.3.1.tgz. Extracting by manifest.
+298 silly tarball no local data for recharts@https://registry.npmjs.org/recharts/-/recharts-2.15.4.tgz. Extracting by manifest.
+299 silly tarball no local data for react-style-singleton@https://registry.npmjs.org/react-style-singleton/-/react-style-singleton-2.2.3.tgz. Extracting by manifest.
+300 silly tarball no local data for react-dom@https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz. Extracting by manifest.
+301 silly tarball no local data for react-day-picker@https://registry.npmjs.org/react-day-picker/-/react-day-picker-9.8.0.tgz. Extracting by manifest.
+302 silly tarball no local data for postcss-value-parser@https://registry.npmjs.org/postcss-value-parser/-/postcss-value-parser-4.2.0.tgz. Extracting by manifest.
+303 silly tarball no local data for react-hook-form@https://registry.npmjs.org/react-hook-form/-/react-hook-form-7.62.0.tgz. Extracting by manifest.
+304 silly tarball no local data for postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.6.tgz. Extracting by manifest.
+305 silly tarball no local data for react-remove-scroll-bar@https://registry.npmjs.org/react-remove-scroll-bar/-/react-remove-scroll-bar-2.3.8.tgz. Extracting by manifest.
+306 silly tarball no local data for react@https://registry.npmjs.org/react/-/react-18.3.1.tgz. Extracting by manifest.
+307 silly tarball no local data for prop-types@https://registry.npmjs.org/prop-types/-/prop-types-15.8.1.tgz. Extracting by manifest.
+308 silly tarball no local data for normalize-range@https://registry.npmjs.org/normalize-range/-/normalize-range-0.1.2.tgz. Extracting by manifest.
+309 silly tarball no local data for nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz. Extracting by manifest.
+310 silly tarball no local data for react-transition-group@https://registry.npmjs.org/react-transition-group/-/react-transition-group-4.4.5.tgz. Extracting by manifest.
+311 silly tarball no local data for node-releases@https://registry.npmjs.org/node-releases/-/node-releases-2.0.20.tgz. Extracting by manifest.
+312 silly tarball no local data for motion-utils@https://registry.npmjs.org/motion-utils/-/motion-utils-12.23.6.tgz. Extracting by manifest.
+313 silly tarball no local data for object-assign@https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz. Extracting by manifest.
+314 silly tarball no local data for mkdirp@https://registry.npmjs.org/mkdirp/-/mkdirp-3.0.1.tgz. Extracting by manifest.
+315 silly tarball no local data for picocolors@https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz. Extracting by manifest.
+316 silly tarball no local data for lucide-react@https://registry.npmjs.org/lucide-react/-/lucide-react-0.454.0.tgz. Extracting by manifest.
+317 silly tarball no local data for next@https://registry.npmjs.org/next/-/next-14.2.16.tgz. Extracting by manifest.
+318 silly tarball no local data for motion-dom@https://registry.npmjs.org/motion-dom/-/motion-dom-12.23.12.tgz. Extracting by manifest.
+319 silly tarball no local data for magic-string@https://registry.npmjs.org/magic-string/-/magic-string-0.30.19.tgz. Extracting by manifest.
+320 silly tarball no local data for lodash@https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz. Extracting by manifest.
+321 silly tarball no local data for minipass@https://registry.npmjs.org/minipass/-/minipass-7.1.2.tgz. Extracting by manifest.
+322 silly tarball no local data for loose-envify@https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz. Extracting by manifest.
+323 silly tarball no local data for next-themes@https://registry.npmjs.org/next-themes/-/next-themes-0.4.6.tgz. Extracting by manifest.
+324 silly tarball no local data for lightningcss-darwin-arm64@https://registry.npmjs.org/lightningcss-darwin-arm64/-/lightningcss-darwin-arm64-1.30.1.tgz. Extracting by manifest.
+325 silly tarball no local data for lightningcss@https://registry.npmjs.org/lightningcss/-/lightningcss-1.30.1.tgz. Extracting by manifest.
+326 silly tarball no local data for jiti@https://registry.npmjs.org/jiti/-/jiti-2.5.1.tgz. Extracting by manifest.
+327 silly tarball no local data for minizlib@https://registry.npmjs.org/minizlib/-/minizlib-3.0.2.tgz. Extracting by manifest.
+328 silly tarball no local data for js-tokens@https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz. Extracting by manifest.
+329 silly tarball no local data for internmap@https://registry.npmjs.org/internmap/-/internmap-2.0.3.tgz. Extracting by manifest.
+330 silly tarball no local data for get-nonce@https://registry.npmjs.org/get-nonce/-/get-nonce-1.0.1.tgz. Extracting by manifest.
+331 silly tarball no local data for framer-motion@https://registry.npmjs.org/framer-motion/-/framer-motion-12.23.12.tgz. Extracting by manifest.
+332 silly tarball no local data for fraction.js@https://registry.npmjs.org/fraction.js/-/fraction.js-4.3.7.tgz. Extracting by manifest.
+333 silly tarball no local data for escalade@https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz. Extracting by manifest.
+334 silly tarball no local data for input-otp@https://registry.npmjs.org/input-otp/-/input-otp-1.4.1.tgz. Extracting by manifest.
+335 silly tarball no local data for fast-equals@https://registry.npmjs.org/fast-equals/-/fast-equals-5.2.2.tgz. Extracting by manifest.
+336 silly tarball no local data for graceful-fs@https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz. Extracting by manifest.
+337 silly tarball no local data for enhanced-resolve@https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.18.3.tgz. Extracting by manifest.
+338 silly tarball no local data for embla-carousel-reactive-utils@https://registry.npmjs.org/embla-carousel-reactive-utils/-/embla-carousel-reactive-utils-8.5.1.tgz. Extracting by manifest.
+339 silly tarball no local data for embla-carousel@https://registry.npmjs.org/embla-carousel/-/embla-carousel-8.5.1.tgz. Extracting by manifest.
+340 silly tarball no local data for electron-to-chromium@https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.214.tgz. Extracting by manifest.
+341 silly tarball no local data for dom-helpers@https://registry.npmjs.org/dom-helpers/-/dom-helpers-5.2.1.tgz. Extracting by manifest.
+342 silly tarball no local data for eventemitter3@https://registry.npmjs.org/eventemitter3/-/eventemitter3-4.0.7.tgz. Extracting by manifest.
+343 silly tarball no local data for detect-node-es@https://registry.npmjs.org/detect-node-es/-/detect-node-es-1.1.0.tgz. Extracting by manifest.
+344 silly tarball no local data for date-fns-jalali@https://registry.npmjs.org/date-fns-jalali/-/date-fns-jalali-4.1.0-0.tgz. Extracting by manifest.
+345 silly tarball no local data for geist@https://registry.npmjs.org/geist/-/geist-1.5.1.tgz. Extracting by manifest.
+346 silly tarball no local data for detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.0.4.tgz. Extracting by manifest.
+347 silly tarball no local data for embla-carousel-react@https://registry.npmjs.org/embla-carousel-react/-/embla-carousel-react-8.5.1.tgz. Extracting by manifest.
+348 silly tarball no local data for d3-time-format@https://registry.npmjs.org/d3-time-format/-/d3-time-format-4.1.0.tgz. Extracting by manifest.
+349 silly tarball no local data for d3-timer@https://registry.npmjs.org/d3-timer/-/d3-timer-3.0.1.tgz. Extracting by manifest.
+350 silly tarball no local data for date-fns@https://registry.npmjs.org/date-fns/-/date-fns-4.1.0.tgz. Extracting by manifest.
+351 silly tarball no local data for d3-time@https://registry.npmjs.org/d3-time/-/d3-time-3.1.0.tgz. Extracting by manifest.
+352 silly tarball no local data for d3-scale@https://registry.npmjs.org/d3-scale/-/d3-scale-4.0.2.tgz. Extracting by manifest.
+353 silly tarball no local data for d3-format@https://registry.npmjs.org/d3-format/-/d3-format-3.1.0.tgz. Extracting by manifest.
+354 silly tarball no local data for d3-shape@https://registry.npmjs.org/d3-shape/-/d3-shape-3.2.0.tgz. Extracting by manifest.
+355 silly tarball no local data for decimal.js-light@https://registry.npmjs.org/decimal.js-light/-/decimal.js-light-2.5.1.tgz. Extracting by manifest.
+356 silly tarball no local data for d3-ease@https://registry.npmjs.org/d3-ease/-/d3-ease-3.0.1.tgz. Extracting by manifest.
+357 silly tarball no local data for d3-color@https://registry.npmjs.org/d3-color/-/d3-color-3.1.0.tgz. Extracting by manifest.
+358 silly tarball no local data for d3-array@https://registry.npmjs.org/d3-array/-/d3-array-3.2.4.tgz. Extracting by manifest.
+359 silly tarball no local data for d3-interpolate@https://registry.npmjs.org/d3-interpolate/-/d3-interpolate-3.0.1.tgz. Extracting by manifest.
+360 silly tarball no local data for csstype@https://registry.npmjs.org/csstype/-/csstype-3.1.3.tgz. Extracting by manifest.
+361 silly tarball no local data for client-only@https://registry.npmjs.org/client-only/-/client-only-0.0.1.tgz. Extracting by manifest.
+362 silly tarball no local data for d3-path@https://registry.npmjs.org/d3-path/-/d3-path-3.1.0.tgz. Extracting by manifest.
+363 silly tarball no local data for class-variance-authority@https://registry.npmjs.org/class-variance-authority/-/class-variance-authority-0.7.1.tgz. Extracting by manifest.
+364 silly tarball no local data for clsx@https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz. Extracting by manifest.
+365 silly tarball no local data for caniuse-lite@https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001741.tgz. Extracting by manifest.
+366 silly tarball no local data for browserslist@https://registry.npmjs.org/browserslist/-/browserslist-4.25.4.tgz. Extracting by manifest.
+367 silly tarball no local data for chownr@https://registry.npmjs.org/chownr/-/chownr-3.0.0.tgz. Extracting by manifest.
+368 silly tarball no local data for cmdk@https://registry.npmjs.org/cmdk/-/cmdk-1.0.4.tgz. Extracting by manifest.
+369 silly tarball no local data for aria-hidden@https://registry.npmjs.org/aria-hidden/-/aria-hidden-1.2.6.tgz. Extracting by manifest.
+370 silly tarball no local data for autoprefixer@https://registry.npmjs.org/autoprefixer/-/autoprefixer-10.4.21.tgz. Extracting by manifest.
+371 silly tarball no local data for busboy@https://registry.npmjs.org/busboy/-/busboy-1.6.0.tgz. Extracting by manifest.
+372 silly tarball no local data for @types/react@https://registry.npmjs.org/@types/react/-/react-18.3.24.tgz. Extracting by manifest.
+373 silly tarball no local data for @types/prop-types@https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.15.tgz. Extracting by manifest.
+374 silly tarball no local data for @types/d3-time@https://registry.npmjs.org/@types/d3-time/-/d3-time-3.0.4.tgz. Extracting by manifest.
+375 silly tarball no local data for @types/d3-timer@https://registry.npmjs.org/@types/d3-timer/-/d3-timer-3.0.2.tgz. Extracting by manifest.
+376 silly tarball no local data for @types/d3-path@https://registry.npmjs.org/@types/d3-path/-/d3-path-3.1.1.tgz. Extracting by manifest.
+377 silly tarball no local data for @types/d3-shape@https://registry.npmjs.org/@types/d3-shape/-/d3-shape-3.1.7.tgz. Extracting by manifest.
+378 silly tarball no local data for @types/react-dom@https://registry.npmjs.org/@types/react-dom/-/react-dom-18.3.7.tgz. Extracting by manifest.
+379 silly tarball no local data for @types/d3-interpolate@https://registry.npmjs.org/@types/d3-interpolate/-/d3-interpolate-3.0.4.tgz. Extracting by manifest.
+380 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-22.18.1.tgz. Extracting by manifest.
+381 silly tarball no local data for @types/d3-ease@https://registry.npmjs.org/@types/d3-ease/-/d3-ease-3.0.2.tgz. Extracting by manifest.
+382 silly tarball no local data for @types/d3-color@https://registry.npmjs.org/@types/d3-color/-/d3-color-3.1.3.tgz. Extracting by manifest.
+383 silly tarball no local data for @tailwindcss/oxide@https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.1.13.tgz. Extracting by manifest.
+384 silly tarball no local data for @tailwindcss/postcss@https://registry.npmjs.org/@tailwindcss/postcss/-/postcss-4.1.13.tgz. Extracting by manifest.
+385 silly tarball no local data for @tailwindcss/node@https://registry.npmjs.org/@tailwindcss/node/-/node-4.1.13.tgz. Extracting by manifest.
+386 silly tarball no local data for @types/d3-scale@https://registry.npmjs.org/@types/d3-scale/-/d3-scale-4.0.9.tgz. Extracting by manifest.
+387 silly tarball no local data for @tailwindcss/oxide-darwin-arm64@https://registry.npmjs.org/@tailwindcss/oxide-darwin-arm64/-/oxide-darwin-arm64-4.1.13.tgz. Extracting by manifest.
+388 silly tarball no local data for @swc/helpers@https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.5.tgz. Extracting by manifest.
+389 silly tarball no local data for @types/d3-array@https://registry.npmjs.org/@types/d3-array/-/d3-array-3.2.1.tgz. Extracting by manifest.
+390 silly tarball no local data for @swc/counter@https://registry.npmjs.org/@swc/counter/-/counter-0.1.3.tgz. Extracting by manifest.
+391 silly tarball no local data for @radix-ui/react-use-rect@https://registry.npmjs.org/@radix-ui/react-use-rect/-/react-use-rect-1.1.0.tgz. Extracting by manifest.
+392 silly tarball no local data for @vercel/analytics@https://registry.npmjs.org/@vercel/analytics/-/analytics-1.3.1.tgz. Extracting by manifest.
+393 silly tarball no local data for @radix-ui/react-use-size@https://registry.npmjs.org/@radix-ui/react-use-size/-/react-use-size-1.1.0.tgz. Extracting by manifest.
+394 silly tarball no local data for @radix-ui/react-use-layout-effect@https://registry.npmjs.org/@radix-ui/react-use-layout-effect/-/react-use-layout-effect-1.1.0.tgz. Extracting by manifest.
+395 silly tarball no local data for @radix-ui/react-visually-hidden@https://registry.npmjs.org/@radix-ui/react-visually-hidden/-/react-visually-hidden-1.1.1.tgz. Extracting by manifest.
+396 silly tarball no local data for @radix-ui/react-use-controllable-state@https://registry.npmjs.org/@radix-ui/react-use-controllable-state/-/react-use-controllable-state-1.1.0.tgz. Extracting by manifest.
+397 silly tarball no local data for @radix-ui/react-use-callback-ref@https://registry.npmjs.org/@radix-ui/react-use-callback-ref/-/react-use-callback-ref-1.1.0.tgz. Extracting by manifest.
+398 silly tarball no local data for @radix-ui/react-use-escape-keydown@https://registry.npmjs.org/@radix-ui/react-use-escape-keydown/-/react-use-escape-keydown-1.1.0.tgz. Extracting by manifest.
+399 silly tarball no local data for @radix-ui/react-tooltip@https://registry.npmjs.org/@radix-ui/react-tooltip/-/react-tooltip-1.1.6.tgz. Extracting by manifest.
+400 silly tarball no local data for @radix-ui/react-toggle@https://registry.npmjs.org/@radix-ui/react-toggle/-/react-toggle-1.1.1.tgz. Extracting by manifest.
+401 silly tarball no local data for @radix-ui/react-use-previous@https://registry.npmjs.org/@radix-ui/react-use-previous/-/react-use-previous-1.1.0.tgz. Extracting by manifest.
+402 silly tarball no local data for @radix-ui/react-toast@https://registry.npmjs.org/@radix-ui/react-toast/-/react-toast-1.2.4.tgz. Extracting by manifest.
+403 silly tarball no local data for @radix-ui/rect@https://registry.npmjs.org/@radix-ui/rect/-/rect-1.1.0.tgz. Extracting by manifest.
+404 silly tarball no local data for @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.1.1.tgz. Extracting by manifest.
+405 silly tarball no local data for @radix-ui/react-toggle-group@https://registry.npmjs.org/@radix-ui/react-toggle-group/-/react-toggle-group-1.1.1.tgz. Extracting by manifest.
+406 silly tarball no local data for @radix-ui/react-slider@https://registry.npmjs.org/@radix-ui/react-slider/-/react-slider-1.2.2.tgz. Extracting by manifest.
+407 silly tarball no local data for @radix-ui/react-separator@https://registry.npmjs.org/@radix-ui/react-separator/-/react-separator-1.1.1.tgz. Extracting by manifest.
+408 silly tarball no local data for @radix-ui/react-select@https://registry.npmjs.org/@radix-ui/react-select/-/react-select-2.1.4.tgz. Extracting by manifest.
+409 silly tarball no local data for @radix-ui/react-switch@https://registry.npmjs.org/@radix-ui/react-switch/-/react-switch-1.1.2.tgz. Extracting by manifest.
+410 silly tarball no local data for @radix-ui/react-roving-focus@https://registry.npmjs.org/@radix-ui/react-roving-focus/-/react-roving-focus-1.1.1.tgz. Extracting by manifest.
+411 silly tarball no local data for @radix-ui/react-radio-group@https://registry.npmjs.org/@radix-ui/react-radio-group/-/react-radio-group-1.2.2.tgz. Extracting by manifest.
+412 silly tarball no local data for @radix-ui/react-tabs@https://registry.npmjs.org/@radix-ui/react-tabs/-/react-tabs-1.1.2.tgz. Extracting by manifest.
+413 silly tarball no local data for @radix-ui/react-progress@https://registry.npmjs.org/@radix-ui/react-progress/-/react-progress-1.1.1.tgz. Extracting by manifest.
+414 silly tarball no local data for @radix-ui/react-primitive@https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.0.1.tgz. Extracting by manifest.
+415 silly tarball no local data for @radix-ui/react-presence@https://registry.npmjs.org/@radix-ui/react-presence/-/react-presence-1.1.2.tgz. Extracting by manifest.
+416 silly tarball no local data for @radix-ui/react-popper@https://registry.npmjs.org/@radix-ui/react-popper/-/react-popper-1.2.1.tgz. Extracting by manifest.
+417 silly tarball no local data for @radix-ui/react-popover@https://registry.npmjs.org/@radix-ui/react-popover/-/react-popover-1.1.4.tgz. Extracting by manifest.
+418 silly tarball no local data for @radix-ui/react-menubar@https://registry.npmjs.org/@radix-ui/react-menubar/-/react-menubar-1.1.4.tgz. Extracting by manifest.
+419 silly tarball no local data for @radix-ui/react-navigation-menu@https://registry.npmjs.org/@radix-ui/react-navigation-menu/-/react-navigation-menu-1.2.3.tgz. Extracting by manifest.
+420 silly tarball no local data for @radix-ui/react-label@https://registry.npmjs.org/@radix-ui/react-label/-/react-label-2.1.1.tgz. Extracting by manifest.
+421 silly tarball no local data for @radix-ui/react-menu@https://registry.npmjs.org/@radix-ui/react-menu/-/react-menu-2.1.4.tgz. Extracting by manifest.
+422 silly tarball no local data for @radix-ui/react-id@https://registry.npmjs.org/@radix-ui/react-id/-/react-id-1.1.0.tgz. Extracting by manifest.
+423 silly tarball no local data for @radix-ui/react-hover-card@https://registry.npmjs.org/@radix-ui/react-hover-card/-/react-hover-card-1.1.4.tgz. Extracting by manifest.
+424 silly tarball no local data for @radix-ui/react-scroll-area@https://registry.npmjs.org/@radix-ui/react-scroll-area/-/react-scroll-area-1.2.2.tgz. Extracting by manifest.
+425 silly tarball no local data for @radix-ui/react-focus-scope@https://registry.npmjs.org/@radix-ui/react-focus-scope/-/react-focus-scope-1.1.1.tgz. Extracting by manifest.
+426 silly tarball no local data for @radix-ui/react-focus-guards@https://registry.npmjs.org/@radix-ui/react-focus-guards/-/react-focus-guards-1.1.1.tgz. Extracting by manifest.
+427 silly tarball no local data for @radix-ui/react-portal@https://registry.npmjs.org/@radix-ui/react-portal/-/react-portal-1.1.3.tgz. Extracting by manifest.
+428 silly tarball no local data for @radix-ui/react-dropdown-menu@https://registry.npmjs.org/@radix-ui/react-dropdown-menu/-/react-dropdown-menu-2.1.4.tgz. Extracting by manifest.
+429 silly tarball no local data for @radix-ui/react-context@https://registry.npmjs.org/@radix-ui/react-context/-/react-context-1.1.1.tgz. Extracting by manifest.
+430 silly tarball no local data for @radix-ui/react-dismissable-layer@https://registry.npmjs.org/@radix-ui/react-dismissable-layer/-/react-dismissable-layer-1.1.3.tgz. Extracting by manifest.
+431 silly tarball no local data for @radix-ui/react-dialog@https://registry.npmjs.org/@radix-ui/react-dialog/-/react-dialog-1.1.4.tgz. Extracting by manifest.
+432 silly tarball no local data for @radix-ui/react-compose-refs@https://registry.npmjs.org/@radix-ui/react-compose-refs/-/react-compose-refs-1.1.1.tgz. Extracting by manifest.
+433 silly tarball no local data for @radix-ui/react-direction@https://registry.npmjs.org/@radix-ui/react-direction/-/react-direction-1.1.0.tgz. Extracting by manifest.
+434 silly tarball no local data for @radix-ui/react-collection@https://registry.npmjs.org/@radix-ui/react-collection/-/react-collection-1.1.1.tgz. Extracting by manifest.
+435 silly tarball no local data for @radix-ui/react-context-menu@https://registry.npmjs.org/@radix-ui/react-context-menu/-/react-context-menu-2.2.4.tgz. Extracting by manifest.
+436 silly tarball no local data for @radix-ui/react-collapsible@https://registry.npmjs.org/@radix-ui/react-collapsible/-/react-collapsible-1.1.2.tgz. Extracting by manifest.
+437 silly tarball no local data for @radix-ui/react-avatar@https://registry.npmjs.org/@radix-ui/react-avatar/-/react-avatar-1.1.2.tgz. Extracting by manifest.
+438 silly tarball no local data for @radix-ui/react-arrow@https://registry.npmjs.org/@radix-ui/react-arrow/-/react-arrow-1.1.1.tgz. Extracting by manifest.
+439 silly tarball no local data for @radix-ui/react-checkbox@https://registry.npmjs.org/@radix-ui/react-checkbox/-/react-checkbox-1.1.3.tgz. Extracting by manifest.
+440 silly tarball no local data for @radix-ui/react-alert-dialog@https://registry.npmjs.org/@radix-ui/react-alert-dialog/-/react-alert-dialog-1.1.4.tgz. Extracting by manifest.
+441 silly tarball no local data for @radix-ui/react-accordion@https://registry.npmjs.org/@radix-ui/react-accordion/-/react-accordion-1.2.2.tgz. Extracting by manifest.
+442 silly tarball no local data for @radix-ui/primitive@https://registry.npmjs.org/@radix-ui/primitive/-/primitive-1.1.1.tgz. Extracting by manifest.
+443 silly tarball no local data for @paper-design/shaders-react@https://registry.npmjs.org/@paper-design/shaders-react/-/shaders-react-0.0.47.tgz. Extracting by manifest.
+444 silly tarball no local data for @next/swc-darwin-arm64@https://registry.npmjs.org/@next/swc-darwin-arm64/-/swc-darwin-arm64-14.2.16.tgz. Extracting by manifest.
+445 silly tarball no local data for @paper-design/shaders@https://registry.npmjs.org/@paper-design/shaders/-/shaders-0.0.47.tgz. Extracting by manifest.
+446 silly tarball no local data for @next/env@https://registry.npmjs.org/@next/env/-/env-14.2.16.tgz. Extracting by manifest.
+447 silly tarball no local data for @radix-ui/react-aspect-ratio@https://registry.npmjs.org/@radix-ui/react-aspect-ratio/-/react-aspect-ratio-1.1.1.tgz. Extracting by manifest.
+448 silly tarball no local data for @jridgewell/trace-mapping@https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.30.tgz. Extracting by manifest.
+449 silly tarball no local data for @jridgewell/sourcemap-codec@https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz. Extracting by manifest.
+450 silly tarball no local data for @jridgewell/resolve-uri@https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz. Extracting by manifest.
+451 silly tarball no local data for @jridgewell/remapping@https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz. Extracting by manifest.
+452 silly tarball no local data for @isaacs/fs-minipass@https://registry.npmjs.org/@isaacs/fs-minipass/-/fs-minipass-4.0.1.tgz. Extracting by manifest.
+453 silly tarball no local data for @jridgewell/gen-mapping@https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz. Extracting by manifest.
+454 silly tarball no local data for @floating-ui/utils@https://registry.npmjs.org/@floating-ui/utils/-/utils-0.2.10.tgz. Extracting by manifest.
+455 silly tarball no local data for @hookform/resolvers@https://registry.npmjs.org/@hookform/resolvers/-/resolvers-3.10.0.tgz. Extracting by manifest.
+456 silly tarball no local data for @floating-ui/react-dom@https://registry.npmjs.org/@floating-ui/react-dom/-/react-dom-2.1.6.tgz. Extracting by manifest.
+457 silly tarball no local data for @radix-ui/number@https://registry.npmjs.org/@radix-ui/number/-/number-1.1.0.tgz. Extracting by manifest.
+458 silly tarball no local data for @floating-ui/core@https://registry.npmjs.org/@floating-ui/core/-/core-1.7.3.tgz. Extracting by manifest.
+459 silly tarball no local data for @emotion/memoize@https://registry.npmjs.org/@emotion/memoize/-/memoize-0.9.0.tgz. Extracting by manifest.
+460 silly tarball no local data for @date-fns/tz@https://registry.npmjs.org/@date-fns/tz/-/tz-1.2.0.tgz. Extracting by manifest.
+461 silly tarball no local data for @emotion/is-prop-valid@https://registry.npmjs.org/@emotion/is-prop-valid/-/is-prop-valid-1.4.0.tgz. Extracting by manifest.
+462 silly tarball no local data for react-is@https://registry.npmjs.org/react-is/-/react-is-16.13.1.tgz. Extracting by manifest.
+463 silly tarball no local data for @alloc/quick-lru@https://registry.npmjs.org/@alloc/quick-lru/-/quick-lru-5.2.0.tgz. Extracting by manifest.
+464 silly tarball no local data for postcss@https://registry.npmjs.org/postcss/-/postcss-8.4.31.tgz. Extracting by manifest.
+465 silly tarball no local data for @floating-ui/dom@https://registry.npmjs.org/@floating-ui/dom/-/dom-1.7.4.tgz. Extracting by manifest.
+466 silly tarball no local data for @babel/runtime@https://registry.npmjs.org/@babel/runtime/-/runtime-7.28.4.tgz. Extracting by manifest.
+467 http fetch GET 200 https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.5.0.tgz 783ms (cache miss)
+468 http fetch GET 200 https://registry.npmjs.org/use-callback-ref/-/use-callback-ref-1.3.3.tgz 824ms (cache miss)
+469 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-6.21.0.tgz 1003ms (cache miss)
+470 http fetch GET 200 https://registry.npmjs.org/use-sidecar/-/use-sidecar-1.1.3.tgz 1009ms (cache miss)
+471 http fetch GET 200 https://registry.npmjs.org/victory-vendor/-/victory-vendor-36.9.2.tgz 1127ms (cache miss)
+472 http fetch GET 200 https://registry.npmjs.org/tw-animate-css/-/tw-animate-css-1.3.3.tgz 1140ms (cache miss)
+473 http fetch GET 200 https://registry.npmjs.org/yallist/-/yallist-5.0.0.tgz 1140ms (cache miss)
+474 http fetch GET 200 https://registry.npmjs.org/tapable/-/tapable-2.2.3.tgz 1147ms (cache miss)
+475 http fetch GET 200 https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.1.3.tgz 1172ms (cache miss)
+476 http fetch GET 200 https://registry.npmjs.org/vaul/-/vaul-0.9.9.tgz 1213ms (cache miss)
+477 http fetch GET 200 https://registry.npmjs.org/tiny-invariant/-/tiny-invariant-1.3.3.tgz 1217ms (cache miss)
+478 http fetch GET 200 https://registry.npmjs.org/zod/-/zod-3.25.67.tgz 1226ms (cache miss)
+479 http fetch GET 200 https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz 1228ms (cache miss)
+480 http fetch GET 200 https://registry.npmjs.org/streamsearch/-/streamsearch-1.1.0.tgz 1721ms (cache miss)
+481 http fetch GET 200 https://registry.npmjs.org/styled-jsx/-/styled-jsx-5.1.1.tgz 1748ms (cache miss)
+482 http fetch GET 200 https://registry.npmjs.org/tar/-/tar-7.4.3.tgz 1752ms (cache miss)
+483 http fetch GET 200 https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.1.13.tgz 1806ms (cache miss)
+484 http fetch GET 200 https://registry.npmjs.org/tailwind-merge/-/tailwind-merge-2.6.0.tgz 1820ms (cache miss)
+485 http fetch GET 200 https://registry.npmjs.org/sonner/-/sonner-1.7.4.tgz 1914ms (cache miss)
+486 http fetch GET 200 https://registry.npmjs.org/tailwindcss-animate/-/tailwindcss-animate-1.0.7.tgz 1938ms (cache miss)
+487 http fetch GET 200 https://registry.npmjs.org/server-only/-/server-only-0.0.1.tgz 1938ms (cache miss)
+488 http fetch GET 200 https://registry.npmjs.org/recharts-scale/-/recharts-scale-0.4.5.tgz 1960ms (cache miss)
+489 http fetch GET 200 https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz 2062ms (cache miss)
+490 http fetch GET 200 https://registry.npmjs.org/scheduler/-/scheduler-0.23.2.tgz 2062ms (cache miss)
+491 http fetch GET 200 https://registry.npmjs.org/react-smooth/-/react-smooth-4.0.4.tgz 2062ms (cache miss)
+492 http fetch GET 200 https://registry.npmjs.org/react-remove-scroll/-/react-remove-scroll-2.7.1.tgz 2084ms (cache miss)
+493 http fetch GET 200 https://registry.npmjs.org/react-resizable-panels/-/react-resizable-panels-2.1.9.tgz 2186ms (cache miss)
+494 http fetch GET 200 https://registry.npmjs.org/react-is/-/react-is-18.3.1.tgz 2356ms (cache miss)
+495 http fetch GET 200 https://registry.npmjs.org/react-style-singleton/-/react-style-singleton-2.2.3.tgz 2580ms (cache miss)
+496 http fetch GET 200 https://registry.npmjs.org/react-day-picker/-/react-day-picker-9.8.0.tgz 2977ms (cache miss)
+497 http fetch GET 200 https://registry.npmjs.org/postcss-value-parser/-/postcss-value-parser-4.2.0.tgz 3038ms (cache miss)
+498 http fetch GET 200 https://registry.npmjs.org/postcss/-/postcss-8.5.6.tgz 3131ms (cache miss)
+499 http fetch GET 200 https://registry.npmjs.org/normalize-range/-/normalize-range-0.1.2.tgz 3269ms (cache miss)
+500 http fetch GET 200 https://registry.npmjs.org/react/-/react-18.3.1.tgz 3270ms (cache miss)
+501 http fetch GET 200 https://registry.npmjs.org/react-remove-scroll-bar/-/react-remove-scroll-bar-2.3.8.tgz 3279ms (cache miss)
+502 http fetch GET 200 https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz 3295ms (cache miss)
+503 http fetch GET 200 https://registry.npmjs.org/react-transition-group/-/react-transition-group-4.4.5.tgz 3328ms (cache miss)
+504 http fetch GET 200 https://registry.npmjs.org/prop-types/-/prop-types-15.8.1.tgz 3331ms (cache miss)
+505 http fetch GET 200 https://registry.npmjs.org/node-releases/-/node-releases-2.0.20.tgz 3539ms (cache miss)
+506 http fetch GET 200 https://registry.npmjs.org/motion-utils/-/motion-utils-12.23.6.tgz 3586ms (cache miss)
+507 http fetch GET 200 https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz 3914ms (cache miss)
+508 http fetch GET 200 https://registry.npmjs.org/mkdirp/-/mkdirp-3.0.1.tgz 3925ms (cache miss)
+509 http fetch GET 200 https://registry.npmjs.org/lightningcss/-/lightningcss-1.30.1.tgz 5129ms (cache miss)
+510 http fetch GET 200 https://registry.npmjs.org/jiti/-/jiti-2.5.1.tgz 5276ms (cache miss)
+511 http fetch GET 200 https://registry.npmjs.org/lightningcss-darwin-arm64/-/lightningcss-darwin-arm64-1.30.1.tgz 5353ms (cache miss)
+512 http fetch GET 200 https://registry.npmjs.org/minizlib/-/minizlib-3.0.2.tgz 5357ms (cache miss)
+513 http fetch GET 200 https://registry.npmjs.org/next-themes/-/next-themes-0.4.6.tgz 5393ms (cache miss)
+514 http fetch GET 200 https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz 5426ms (cache miss)
+515 http fetch GET 200 https://registry.npmjs.org/internmap/-/internmap-2.0.3.tgz 5437ms (cache miss)
+516 http fetch GET 200 https://registry.npmjs.org/get-nonce/-/get-nonce-1.0.1.tgz 5471ms (cache miss)
+517 http fetch GET 200 https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz 5473ms (cache miss)
+518 http fetch GET 200 https://registry.npmjs.org/recharts/-/recharts-2.15.4.tgz 5623ms (cache miss)
+519 http fetch GET 200 https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz 5638ms (cache miss)
+520 http fetch GET 200 https://registry.npmjs.org/fraction.js/-/fraction.js-4.3.7.tgz 5646ms (cache miss)
+521 http fetch GET 200 https://registry.npmjs.org/input-otp/-/input-otp-1.4.1.tgz 5657ms (cache miss)
+522 http fetch GET 200 https://registry.npmjs.org/framer-motion/-/framer-motion-12.23.12.tgz 5670ms (cache miss)
+523 http fetch GET 200 https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz 5753ms (cache miss)
+524 http fetch GET 200 https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz 5753ms (cache miss)
+525 http fetch GET 200 https://registry.npmjs.org/fast-equals/-/fast-equals-5.2.2.tgz 5773ms (cache miss)
+526 http fetch GET 200 https://registry.npmjs.org/embla-carousel-reactive-utils/-/embla-carousel-reactive-utils-8.5.1.tgz 5782ms (cache miss)
+527 http fetch GET 200 https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.18.3.tgz 5782ms (cache miss)
+528 http fetch GET 200 https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.214.tgz 5854ms (cache miss)
+529 http fetch GET 200 https://registry.npmjs.org/embla-carousel/-/embla-carousel-8.5.1.tgz 5863ms (cache miss)
+530 http fetch GET 200 https://registry.npmjs.org/dom-helpers/-/dom-helpers-5.2.1.tgz 5948ms (cache miss)
+531 http fetch GET 200 https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz 9116ms (cache miss)
+532 http fetch GET 200 https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz 10447ms (cache miss)
+533 http fetch GET 200 https://registry.npmjs.org/react-hook-form/-/react-hook-form-7.62.0.tgz 10630ms (cache miss)
+534 http fetch GET 200 https://registry.npmjs.org/detect-node-es/-/detect-node-es-1.1.0.tgz 10647ms (cache miss)
+535 http fetch GET 200 https://registry.npmjs.org/magic-string/-/magic-string-0.30.19.tgz 10654ms (cache miss)
+536 http fetch GET 200 https://registry.npmjs.org/detect-libc/-/detect-libc-2.0.4.tgz 10660ms (cache miss)
+537 http fetch GET 200 https://registry.npmjs.org/eventemitter3/-/eventemitter3-4.0.7.tgz 10663ms (cache miss)
+538 http fetch GET 200 https://registry.npmjs.org/embla-carousel-react/-/embla-carousel-react-8.5.1.tgz 10671ms (cache miss)
+539 http fetch GET 200 https://registry.npmjs.org/motion-dom/-/motion-dom-12.23.12.tgz 10731ms (cache miss)
+540 http fetch GET 200 https://registry.npmjs.org/typescript/-/typescript-5.9.2.tgz 10739ms (cache miss)
+541 http fetch GET 200 https://registry.npmjs.org/geist/-/geist-1.5.1.tgz 10757ms (cache miss)
+542 http fetch GET 200 https://registry.npmjs.org/d3-timer/-/d3-timer-3.0.1.tgz 10818ms (cache miss)
+543 http fetch GET 200 https://registry.npmjs.org/d3-time-format/-/d3-time-format-4.1.0.tgz 10820ms (cache miss)
+544 http fetch GET 200 https://registry.npmjs.org/minipass/-/minipass-7.1.2.tgz 10823ms (cache miss)
+545 http fetch GET 200 https://registry.npmjs.org/d3-time/-/d3-time-3.1.0.tgz 10820ms (cache miss)
+546 http fetch GET 200 https://registry.npmjs.org/d3-ease/-/d3-ease-3.0.1.tgz 10850ms (cache miss)
+547 http fetch GET 200 https://registry.npmjs.org/d3-scale/-/d3-scale-4.0.2.tgz 10855ms (cache miss)
+548 http fetch GET 200 https://registry.npmjs.org/d3-format/-/d3-format-3.1.0.tgz 10867ms (cache miss)
+549 http fetch GET 200 https://registry.npmjs.org/d3-color/-/d3-color-3.1.0.tgz 10881ms (cache miss)
+550 http fetch GET 200 https://registry.npmjs.org/decimal.js-light/-/decimal.js-light-2.5.1.tgz 10884ms (cache miss)
+551 http fetch GET 200 https://registry.npmjs.org/d3-interpolate/-/d3-interpolate-3.0.1.tgz 10894ms (cache miss)
+552 http fetch GET 200 https://registry.npmjs.org/d3-array/-/d3-array-3.2.4.tgz 10902ms (cache miss)
+553 http fetch GET 200 https://registry.npmjs.org/d3-shape/-/d3-shape-3.2.0.tgz 10903ms (cache miss)
+554 http fetch GET 200 https://registry.npmjs.org/client-only/-/client-only-0.0.1.tgz 10979ms (cache miss)
+555 http fetch GET 200 https://registry.npmjs.org/class-variance-authority/-/class-variance-authority-0.7.1.tgz 10980ms (cache miss)
+556 http fetch GET 200 https://registry.npmjs.org/d3-path/-/d3-path-3.1.0.tgz 10982ms (cache miss)
+557 http fetch GET 200 https://registry.npmjs.org/browserslist/-/browserslist-4.25.4.tgz 10983ms (cache miss)
+558 http fetch GET 200 https://registry.npmjs.org/chownr/-/chownr-3.0.0.tgz 10991ms (cache miss)
+559 http fetch GET 200 https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz 10994ms (cache miss)
+560 http fetch GET 200 https://registry.npmjs.org/cmdk/-/cmdk-1.0.4.tgz 10999ms (cache miss)
+561 http fetch GET 200 https://registry.npmjs.org/aria-hidden/-/aria-hidden-1.2.6.tgz 11000ms (cache miss)
+562 http fetch GET 200 https://registry.npmjs.org/busboy/-/busboy-1.6.0.tgz 11020ms (cache miss)
+563 http fetch GET 200 https://registry.npmjs.org/autoprefixer/-/autoprefixer-10.4.21.tgz 11056ms (cache miss)
+564 http fetch GET 200 https://registry.npmjs.org/csstype/-/csstype-3.1.3.tgz 11084ms (cache miss)
+565 http fetch GET 200 https://registry.npmjs.org/@types/d3-path/-/d3-path-3.1.1.tgz 11161ms (cache miss)
+566 http fetch GET 200 https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.15.tgz 11172ms (cache miss)
+567 http fetch GET 200 https://registry.npmjs.org/@types/d3-time/-/d3-time-3.0.4.tgz 11174ms (cache miss)
+568 http fetch GET 200 https://registry.npmjs.org/@types/d3-timer/-/d3-timer-3.0.2.tgz 11176ms (cache miss)
+569 http fetch GET 200 https://registry.npmjs.org/@types/d3-color/-/d3-color-3.1.3.tgz 11179ms (cache miss)
+570 http fetch GET 200 https://registry.npmjs.org/@types/d3-interpolate/-/d3-interpolate-3.0.4.tgz 11179ms (cache miss)
+571 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.1.13.tgz 11180ms (cache miss)
+572 http fetch GET 200 https://registry.npmjs.org/@types/react-dom/-/react-dom-18.3.7.tgz 11180ms (cache miss)
+573 http fetch GET 200 https://registry.npmjs.org/@types/d3-ease/-/d3-ease-3.0.2.tgz 11181ms (cache miss)
+574 http fetch GET 200 https://registry.npmjs.org/@types/d3-shape/-/d3-shape-3.1.7.tgz 11182ms (cache miss)
+575 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/postcss/-/postcss-4.1.13.tgz 11222ms (cache miss)
+576 http fetch GET 200 https://registry.npmjs.org/@types/d3-scale/-/d3-scale-4.0.9.tgz 11233ms (cache miss)
+577 http fetch GET 200 https://registry.npmjs.org/@swc/counter/-/counter-0.1.3.tgz 11236ms (cache miss)
+578 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/node/-/node-4.1.13.tgz 11238ms (cache miss)
+579 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-use-layout-effect/-/react-use-layout-effect-1.1.0.tgz 11238ms (cache miss)
+580 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-use-rect/-/react-use-rect-1.1.0.tgz 11238ms (cache miss)
+581 http fetch GET 200 https://registry.npmjs.org/@types/d3-array/-/d3-array-3.2.1.tgz 11241ms (cache miss)
+582 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-use-size/-/react-use-size-1.1.0.tgz 11252ms (cache miss)
+583 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-use-controllable-state/-/react-use-controllable-state-1.1.0.tgz 11252ms (cache miss)
+584 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-visually-hidden/-/react-visually-hidden-1.1.1.tgz 11258ms (cache miss)
+585 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-use-callback-ref/-/react-use-callback-ref-1.1.0.tgz 11268ms (cache miss)
+586 http fetch GET 200 https://registry.npmjs.org/@types/react/-/react-18.3.24.tgz 11283ms (cache miss)
+587 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/oxide-darwin-arm64/-/oxide-darwin-arm64-4.1.13.tgz 11321ms (cache miss)
+588 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-use-escape-keydown/-/react-use-escape-keydown-1.1.0.tgz 11324ms (cache miss)
+589 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-separator/-/react-separator-1.1.1.tgz 11342ms (cache miss)
+590 http fetch GET 200 https://registry.npmjs.org/@radix-ui/rect/-/rect-1.1.0.tgz 11343ms (cache miss)
+591 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-use-previous/-/react-use-previous-1.1.0.tgz 11343ms (cache miss)
+592 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-tooltip/-/react-tooltip-1.1.6.tgz 11345ms (cache miss)
+593 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-toggle-group/-/react-toggle-group-1.1.1.tgz 11361ms (cache miss)
+594 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-switch/-/react-switch-1.1.2.tgz 11367ms (cache miss)
+595 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-select/-/react-select-2.1.4.tgz 11369ms (cache miss)
+596 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.0.1.tgz 11438ms (cache miss)
+597 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-tabs/-/react-tabs-1.1.2.tgz 11440ms (cache miss)
+598 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-radio-group/-/react-radio-group-1.2.2.tgz 11462ms (cache miss)
+599 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-popper/-/react-popper-1.2.1.tgz 11463ms (cache miss)
+600 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-popover/-/react-popover-1.1.4.tgz 11505ms (cache miss)
+601 http fetch GET 200 https://registry.npmjs.org/@vercel/analytics/-/analytics-1.3.1.tgz 11518ms (cache miss)
+602 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-toast/-/react-toast-1.2.4.tgz 11531ms (cache miss)
+603 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-label/-/react-label-2.1.1.tgz 11540ms (cache miss)
+604 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-menu/-/react-menu-2.1.4.tgz 11548ms (cache miss)
+605 http fetch GET 200 https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001741.tgz 11556ms (cache miss)
+606 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-id/-/react-id-1.1.0.tgz 11564ms (cache miss)
+607 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-toggle/-/react-toggle-1.1.1.tgz 11611ms (cache miss)
+608 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-hover-card/-/react-hover-card-1.1.4.tgz 11611ms (cache miss)
+609 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-22.18.1.tgz 11617ms (cache miss)
+610 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-scroll-area/-/react-scroll-area-1.2.2.tgz 11614ms (cache miss)
+611 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-focus-guards/-/react-focus-guards-1.1.1.tgz 11641ms (cache miss)
+612 http fetch GET 200 https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.5.tgz 11647ms (cache miss)
+613 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-portal/-/react-portal-1.1.3.tgz 11644ms (cache miss)
+614 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-focus-scope/-/react-focus-scope-1.1.1.tgz 11645ms (cache miss)
+615 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-dropdown-menu/-/react-dropdown-menu-2.1.4.tgz 11651ms (cache miss)
+616 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-dismissable-layer/-/react-dismissable-layer-1.1.3.tgz 11677ms (cache miss)
+617 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-context/-/react-context-1.1.1.tgz 11677ms (cache miss)
+618 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-menubar/-/react-menubar-1.1.4.tgz 11695ms (cache miss)
+619 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-dialog/-/react-dialog-1.1.4.tgz 11695ms (cache miss)
+620 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-collection/-/react-collection-1.1.1.tgz 11717ms (cache miss)
+621 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-direction/-/react-direction-1.1.0.tgz 11717ms (cache miss)
+622 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-navigation-menu/-/react-navigation-menu-1.2.3.tgz 11722ms (cache miss)
+623 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-slider/-/react-slider-1.2.2.tgz 11725ms (cache miss)
+624 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-progress/-/react-progress-1.1.1.tgz 11764ms (cache miss)
+625 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-context-menu/-/react-context-menu-2.2.4.tgz 11764ms (cache miss)
+626 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-arrow/-/react-arrow-1.1.1.tgz 11773ms (cache miss)
+627 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-collapsible/-/react-collapsible-1.1.2.tgz 11774ms (cache miss)
+628 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-avatar/-/react-avatar-1.1.2.tgz 11774ms (cache miss)
+629 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-checkbox/-/react-checkbox-1.1.3.tgz 11794ms (cache miss)
+630 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-alert-dialog/-/react-alert-dialog-1.1.4.tgz 11796ms (cache miss)
+631 http fetch GET 200 https://registry.npmjs.org/@radix-ui/primitive/-/primitive-1.1.1.tgz 11837ms (cache miss)
+632 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-accordion/-/react-accordion-1.2.2.tgz 11841ms (cache miss)
+633 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-aspect-ratio/-/react-aspect-ratio-1.1.1.tgz 11842ms (cache miss)
+634 http fetch GET 200 https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz 11854ms (cache miss)
+635 http fetch GET 200 https://registry.npmjs.org/date-fns-jalali/-/date-fns-jalali-4.1.0-0.tgz 11879ms (cache miss)
+636 http fetch GET 200 https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz 11869ms (cache miss)
+637 http fetch GET 200 https://registry.npmjs.org/@isaacs/fs-minipass/-/fs-minipass-4.0.1.tgz 11884ms (cache miss)
+638 http fetch GET 200 https://registry.npmjs.org/@next/env/-/env-14.2.16.tgz 11902ms (cache miss)
+639 http fetch GET 200 https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz 11908ms (cache miss)
+640 http fetch GET 200 https://registry.npmjs.org/lucide-react/-/lucide-react-0.454.0.tgz 11925ms (cache miss)
+641 http fetch GET 200 https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz 11932ms (cache miss)
+642 http fetch GET 200 https://registry.npmjs.org/@floating-ui/react-dom/-/react-dom-2.1.6.tgz 11946ms (cache miss)
+643 http fetch GET 200 https://registry.npmjs.org/@floating-ui/utils/-/utils-0.2.10.tgz 11946ms (cache miss)
+644 http fetch GET 200 https://registry.npmjs.org/@radix-ui/number/-/number-1.1.0.tgz 11970ms (cache miss)
+645 http fetch GET 200 https://registry.npmjs.org/@emotion/memoize/-/memoize-0.9.0.tgz 11984ms (cache miss)
+646 http fetch GET 200 https://registry.npmjs.org/react-is/-/react-is-16.13.1.tgz 11994ms (cache miss)
+647 http fetch GET 200 https://registry.npmjs.org/@emotion/is-prop-valid/-/is-prop-valid-1.4.0.tgz 12020ms (cache miss)
+648 http fetch GET 200 https://registry.npmjs.org/@alloc/quick-lru/-/quick-lru-5.2.0.tgz 12048ms (cache miss)
+649 http fetch GET 200 https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.30.tgz 12053ms (cache miss)
+650 http fetch GET 200 https://registry.npmjs.org/postcss/-/postcss-8.4.31.tgz 12057ms (cache miss)
+651 http fetch GET 200 https://registry.npmjs.org/@floating-ui/dom/-/dom-1.7.4.tgz 12060ms (cache miss)
+652 http fetch GET 200 https://registry.npmjs.org/@babel/runtime/-/runtime-7.28.4.tgz 12112ms (cache miss)
+653 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.1.1.tgz 12165ms (cache miss)
+654 http fetch GET 200 https://registry.npmjs.org/@hookform/resolvers/-/resolvers-3.10.0.tgz 12190ms (cache miss)
+655 http fetch GET 200 https://registry.npmjs.org/@date-fns/tz/-/tz-1.2.0.tgz 12196ms (cache miss)
+656 http fetch GET 200 https://registry.npmjs.org/@floating-ui/core/-/core-1.7.3.tgz 12201ms (cache miss)
+657 http fetch GET 200 https://registry.npmjs.org/@paper-design/shaders/-/shaders-0.0.47.tgz 12220ms (cache miss)
+658 http fetch GET 200 https://registry.npmjs.org/@paper-design/shaders-react/-/shaders-react-0.0.47.tgz 12252ms (cache miss)
+659 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-roving-focus/-/react-roving-focus-1.1.1.tgz 12266ms (cache miss)
+660 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-presence/-/react-presence-1.1.2.tgz 12298ms (cache miss)
+661 http fetch GET 200 https://registry.npmjs.org/next/-/next-14.2.16.tgz 12480ms (cache miss)
+662 http fetch GET 200 https://registry.npmjs.org/@radix-ui/react-compose-refs/-/react-compose-refs-1.1.1.tgz 12594ms (cache miss)
+663 http fetch GET 200 https://registry.npmjs.org/date-fns/-/date-fns-4.1.0.tgz 12794ms (cache miss)
+664 http fetch GET 200 https://registry.npmjs.org/@next/swc-darwin-arm64/-/swc-darwin-arm64-14.2.16.tgz 18659ms (cache miss)
+665 info run @tailwindcss/oxide@4.1.13 postinstall node_modules/@tailwindcss/oxide node ./scripts/install.js
+666 info run @tailwindcss/oxide@4.1.13 postinstall { code: 0, signal: null }
+667 silly ADD node_modules/zod
+668 silly ADD node_modules/yallist
+669 silly ADD node_modules/victory-vendor
+670 silly ADD node_modules/vaul
+671 silly ADD node_modules/use-sync-external-store
+672 silly ADD node_modules/use-sidecar
+673 silly ADD node_modules/use-callback-ref
+674 silly ADD node_modules/update-browserslist-db
+675 silly ADD node_modules/undici-types
+676 silly ADD node_modules/typescript
+677 silly ADD node_modules/tw-animate-css
+678 silly ADD node_modules/tslib
+679 silly ADD node_modules/tiny-invariant
+680 silly ADD node_modules/tar
+681 silly ADD node_modules/tapable
+682 silly ADD node_modules/tailwindcss-animate
+683 silly ADD node_modules/tailwindcss
+684 silly ADD node_modules/tailwind-merge
+685 silly ADD node_modules/styled-jsx
+686 silly ADD node_modules/streamsearch
+687 silly ADD node_modules/source-map-js
+688 silly ADD node_modules/sonner
+689 silly ADD node_modules/server-only
+690 silly ADD node_modules/scheduler
+691 silly ADD node_modules/recharts-scale
+692 silly ADD node_modules/recharts
+693 silly ADD node_modules/react-transition-group
+694 silly ADD node_modules/react-style-singleton
+695 silly ADD node_modules/react-smooth
+696 silly ADD node_modules/react-resizable-panels
+697 silly ADD node_modules/react-remove-scroll-bar
+698 silly ADD node_modules/react-remove-scroll
+699 silly ADD node_modules/react-is
+700 silly ADD node_modules/react-hook-form
+701 silly ADD node_modules/react-dom
+702 silly ADD node_modules/react-day-picker
+703 silly ADD node_modules/react
+704 silly ADD node_modules/prop-types
+705 silly ADD node_modules/prop-types/node_modules/react-is
+706 silly ADD node_modules/postcss-value-parser
+707 silly ADD node_modules/postcss
+708 silly ADD node_modules/picocolors
+709 silly ADD node_modules/object-assign
+710 silly ADD node_modules/normalize-range
+711 silly ADD node_modules/node-releases
+712 silly ADD node_modules/next-themes
+713 silly ADD node_modules/next
+714 silly ADD node_modules/next/node_modules/postcss
+715 silly ADD node_modules/nanoid
+716 silly ADD node_modules/motion-utils
+717 silly ADD node_modules/motion-dom
+718 silly ADD node_modules/mkdirp
+719 silly ADD node_modules/minizlib
+720 silly ADD node_modules/minipass
+721 silly ADD node_modules/magic-string
+722 silly ADD node_modules/lucide-react
+723 silly ADD node_modules/loose-envify
+724 silly ADD node_modules/lodash
+725 silly ADD
+726 silly ADD
+727 silly ADD
+728 silly ADD
+729 silly ADD
+730 silly ADD
+731 silly ADD
+732 silly ADD
+733 silly ADD
+734 silly ADD node_modules/lightningcss-darwin-arm64
+735 silly ADD node_modules/lightningcss
+736 silly ADD node_modules/js-tokens
+737 silly ADD node_modules/jiti
+738 silly ADD node_modules/internmap
+739 silly ADD node_modules/input-otp
+740 silly ADD node_modules/graceful-fs
+741 silly ADD node_modules/get-nonce
+742 silly ADD node_modules/geist
+743 silly ADD node_modules/framer-motion
+744 silly ADD node_modules/fraction.js
+745 silly ADD node_modules/fast-equals
+746 silly ADD node_modules/eventemitter3
+747 silly ADD node_modules/escalade
+748 silly ADD node_modules/enhanced-resolve
+749 silly ADD node_modules/embla-carousel-reactive-utils
+750 silly ADD node_modules/embla-carousel-react
+751 silly ADD node_modules/embla-carousel
+752 silly ADD node_modules/electron-to-chromium
+753 silly ADD node_modules/dom-helpers
+754 silly ADD node_modules/detect-node-es
+755 silly ADD node_modules/detect-libc
+756 silly ADD node_modules/decimal.js-light
+757 silly ADD node_modules/date-fns-jalali
+758 silly ADD node_modules/date-fns
+759 silly ADD node_modules/d3-timer
+760 silly ADD node_modules/d3-time-format
+761 silly ADD node_modules/d3-time
+762 silly ADD node_modules/d3-shape
+763 silly ADD node_modules/d3-scale
+764 silly ADD node_modules/d3-path
+765 silly ADD node_modules/d3-interpolate
+766 silly ADD node_modules/d3-format
+767 silly ADD node_modules/d3-ease
+768 silly ADD node_modules/d3-color
+769 silly ADD node_modules/d3-array
+770 silly ADD node_modules/csstype
+771 silly ADD node_modules/cmdk
+772 silly ADD node_modules/clsx
+773 silly ADD node_modules/client-only
+774 silly ADD node_modules/class-variance-authority
+775 silly ADD node_modules/chownr
+776 silly ADD node_modules/caniuse-lite
+777 silly ADD node_modules/busboy
+778 silly ADD node_modules/browserslist
+779 silly ADD node_modules/autoprefixer
+780 silly ADD node_modules/aria-hidden
+781 silly ADD node_modules/@vercel/analytics
+782 silly ADD node_modules/@types/react-dom
+783 silly ADD node_modules/@types/react
+784 silly ADD node_modules/@types/prop-types
+785 silly ADD node_modules/@types/node
+786 silly ADD node_modules/@types/d3-timer
+787 silly ADD node_modules/@types/d3-time
+788 silly ADD node_modules/@types/d3-shape
+789 silly ADD node_modules/@types/d3-scale
+790 silly ADD node_modules/@types/d3-path
+791 silly ADD node_modules/@types/d3-interpolate
+792 silly ADD node_modules/@types/d3-ease
+793 silly ADD node_modules/@types/d3-color
+794 silly ADD node_modules/@types/d3-array
+795 silly ADD node_modules/@tailwindcss/postcss
+796 silly ADD
+797 silly ADD
+798 silly ADD
+799 silly ADD
+800 silly ADD
+801 silly ADD
+802 silly ADD
+803 silly ADD
+804 silly ADD
+805 silly ADD
+806 silly ADD node_modules/@tailwindcss/oxide-darwin-arm64
+807 silly ADD
+808 silly ADD node_modules/@tailwindcss/oxide
+809 silly ADD node_modules/@tailwindcss/node
+810 silly ADD node_modules/@swc/helpers
+811 silly ADD node_modules/@swc/counter
+812 silly ADD node_modules/@radix-ui/rect
+813 silly ADD node_modules/@radix-ui/react-visually-hidden
+814 silly ADD node_modules/@radix-ui/react-use-size
+815 silly ADD node_modules/@radix-ui/react-use-rect
+816 silly ADD node_modules/@radix-ui/react-use-previous
+817 silly ADD node_modules/@radix-ui/react-use-layout-effect
+818 silly ADD node_modules/@radix-ui/react-use-escape-keydown
+819 silly ADD node_modules/@radix-ui/react-use-controllable-state
+820 silly ADD node_modules/@radix-ui/react-use-callback-ref
+821 silly ADD node_modules/@radix-ui/react-tooltip
+822 silly ADD node_modules/@radix-ui/react-toggle-group
+823 silly ADD node_modules/@radix-ui/react-toggle
+824 silly ADD node_modules/@radix-ui/react-toast
+825 silly ADD node_modules/@radix-ui/react-tabs
+826 silly ADD node_modules/@radix-ui/react-switch
+827 silly ADD node_modules/@radix-ui/react-slot
+828 silly ADD node_modules/@radix-ui/react-slider
+829 silly ADD node_modules/@radix-ui/react-separator
+830 silly ADD node_modules/@radix-ui/react-select
+831 silly ADD node_modules/@radix-ui/react-scroll-area
+832 silly ADD node_modules/@radix-ui/react-roving-focus
+833 silly ADD node_modules/@radix-ui/react-radio-group
+834 silly ADD node_modules/@radix-ui/react-progress
+835 silly ADD node_modules/@radix-ui/react-primitive
+836 silly ADD node_modules/@radix-ui/react-presence
+837 silly ADD node_modules/@radix-ui/react-portal
+838 silly ADD node_modules/@radix-ui/react-popper
+839 silly ADD node_modules/@radix-ui/react-popover
+840 silly ADD node_modules/@radix-ui/react-navigation-menu
+841 silly ADD node_modules/@radix-ui/react-menubar
+842 silly ADD node_modules/@radix-ui/react-menu
+843 silly ADD node_modules/@radix-ui/react-label
+844 silly ADD node_modules/@radix-ui/react-id
+845 silly ADD node_modules/@radix-ui/react-hover-card
+846 silly ADD node_modules/@radix-ui/react-focus-scope
+847 silly ADD node_modules/@radix-ui/react-focus-guards
+848 silly ADD node_modules/@radix-ui/react-dropdown-menu
+849 silly ADD node_modules/@radix-ui/react-dismissable-layer
+850 silly ADD node_modules/@radix-ui/react-direction
+851 silly ADD node_modules/@radix-ui/react-dialog
+852 silly ADD node_modules/@radix-ui/react-context-menu
+853 silly ADD node_modules/@radix-ui/react-context
+854 silly ADD node_modules/@radix-ui/react-compose-refs
+855 silly ADD node_modules/@radix-ui/react-collection
+856 silly ADD node_modules/@radix-ui/react-collapsible
+857 silly ADD node_modules/@radix-ui/react-checkbox
+858 silly ADD node_modules/@radix-ui/react-avatar
+859 silly ADD node_modules/@radix-ui/react-aspect-ratio
+860 silly ADD node_modules/@radix-ui/react-arrow
+861 silly ADD node_modules/@radix-ui/react-alert-dialog
+862 silly ADD node_modules/@radix-ui/react-accordion
+863 silly ADD node_modules/@radix-ui/primitive
+864 silly ADD node_modules/@radix-ui/number
+865 silly ADD node_modules/@paper-design/shaders-react
+866 silly ADD node_modules/@paper-design/shaders
+867 silly ADD
+868 silly ADD
+869 silly ADD
+870 silly ADD
+871 silly ADD
+872 silly ADD
+873 silly ADD
+874 silly ADD
+875 silly ADD node_modules/@next/swc-darwin-arm64
+876 silly ADD node_modules/@next/env
+877 silly ADD node_modules/@jridgewell/trace-mapping
+878 silly ADD node_modules/@jridgewell/sourcemap-codec
+879 silly ADD node_modules/@jridgewell/resolve-uri
+880 silly ADD node_modules/@jridgewell/remapping
+881 silly ADD node_modules/@jridgewell/gen-mapping
+882 silly ADD node_modules/@isaacs/fs-minipass
+883 silly ADD node_modules/@hookform/resolvers
+884 silly ADD node_modules/@floating-ui/utils
+885 silly ADD node_modules/@floating-ui/react-dom
+886 silly ADD node_modules/@floating-ui/dom
+887 silly ADD node_modules/@floating-ui/core
+888 silly ADD node_modules/@emotion/memoize
+889 silly ADD node_modules/@emotion/is-prop-valid
+890 silly ADD node_modules/@date-fns/tz
+891 silly ADD node_modules/@babel/runtime
+892 silly ADD node_modules/@alloc/quick-lru
+893 verbose cwd /Users/maniteju/teju_portfolio/Portfolio
+894 verbose os Darwin 25.1.0
+895 verbose node v22.14.0
+896 verbose npm  v10.9.2
+897 verbose exit 0
+898 info ok
