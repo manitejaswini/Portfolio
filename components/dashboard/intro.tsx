@@ -24,14 +24,13 @@ export default function DashboardIntro() {
           </div>
 
           <div className="mt-8 max-w-4xl">
-            <p className="text-white/60 text-xs tracking-[0.22em] uppercase">Tejaswini</p>
 
             <h1 className="mt-3 text-4xl md:text-7xl font-semibold text-white tracking-tight leading-[1.02]">
-              <span className="instrument italic font-medium">Full Stack</span> Developer
+              <span className="instrument italic font-medium">TEJASWINI</span>
             </h1>
 
             <p className="mt-4 text-white/80 text-sm md:text-base max-w-2xl">
-              Full Stack Developer | Computer Science Student | Web3
+              Full Stack Developer | Computer Science Student | Exploring Web3 and AI
             </p>
 
             <div className="mt-6 flex flex-wrap gap-2">

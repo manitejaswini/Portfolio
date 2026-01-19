@@ -1,6 +1,6 @@
 "use client"
 
-import GlassCard3D from "@/components/glass-card-3d"
+import FrameCard from "@/components/dashboard/frame-card"
 import { Brain, Palette, Users, Mic } from "lucide-react"
 
 export default function AboutMeSection() {
@@ -17,7 +17,7 @@ export default function AboutMeSection() {
 
       <div className="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
         <div className="lg:col-span-8">
-          <GlassCard3D variant="default" glowColor="indigo">
+          <FrameCard>
             <div className="space-y-4 text-white/80 text-sm leading-relaxed">
               <p>
                 <span className="text-white font-semibold">I am a Computer Science Engineering student</span> passionate
@@ -34,11 +34,11 @@ export default function AboutMeSection() {
                 meaningful impact.
               </p>
             </div>
-          </GlassCard3D>
+          </FrameCard>
         </div>
 
         <div className="lg:col-span-4">
-          <GlassCard3D variant="subtle" glowColor="emerald">
+          <FrameCard>
             <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">Highlights</p>
             <ul className="mt-4 space-y-3 text-white/80 text-sm">
               <li className="flex items-start gap-3">
@@ -74,7 +74,7 @@ export default function AboutMeSection() {
                 </span>
               </li>
             </ul>
-          </GlassCard3D>
+          </FrameCard>
         </div>
       </div>
 

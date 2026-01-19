@@ -1,6 +1,6 @@
 "use client"
 
-import GlassCard3D from "@/components/glass-card-3d"
+import FrameCard from "@/components/dashboard/frame-card"
 import { Award, Database, PenTool, ShieldCheck } from "lucide-react"
 
 export default function CertificationsSection() {
@@ -9,17 +9,17 @@ export default function CertificationsSection() {
       <div className="flex items-end justify-between gap-4 flex-wrap">
         <div>
           <h2 className="text-white text-2xl md:text-4xl font-semibold tracking-tight">
-            CREDENTIALS <span className="instrument italic font-medium text-white/90">+ CERTS</span>
+          Courses & Certifications<span className="instrument italic font-medium text-white/90"></span>
           </h2>
         </div>
         <div className="inline-flex items-center gap-2 text-white/60 text-xs tracking-wide uppercase">
           <Award className="h-4 w-4 text-amber-200" />
-          Courses & Certifications
+          
         </div>
       </div>
 
       <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
-        <GlassCard3D variant="default" glowColor="amber">
+        <FrameCard>
           <div className="flex items-start justify-between gap-3">
             <div>
               <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">Oracle</p>
@@ -29,9 +29,9 @@ export default function CertificationsSection() {
               <Award className="h-5 w-5 text-amber-200" />
             </span>
           </div>
-        </GlassCard3D>
+        </FrameCard>
 
-        <GlassCard3D variant="default" glowColor="ocean">
+        <FrameCard>
           <div className="flex items-start justify-between gap-3">
             <div>
               <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">Oracle</p>
@@ -41,9 +41,9 @@ export default function CertificationsSection() {
               <Database className="h-5 w-5 text-sky-200" />
             </span>
           </div>
-        </GlassCard3D>
+        </FrameCard>
 
-        <GlassCard3D variant="subtle" glowColor="rose">
+        <FrameCard>
           <div className="flex items-start justify-between gap-3">
             <div>
               <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">Udemy</p>
@@ -53,9 +53,9 @@ export default function CertificationsSection() {
               <PenTool className="h-5 w-5 text-rose-200" />
             </span>
           </div>
-        </GlassCard3D>
+        </FrameCard>
 
-        <GlassCard3D variant="subtle" glowColor="emerald">
+        <FrameCard>
           <div className="flex items-start justify-between gap-3">
             <div>
               <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">IBM SkillsBuild</p>
@@ -65,7 +65,7 @@ export default function CertificationsSection() {
               <ShieldCheck className="h-5 w-5 text-emerald-200" />
             </span>
           </div>
-        </GlassCard3D>
+        </FrameCard>
       </div>
 
       <div className="mt-10 h-px w-full bg-gradient-to-r from-transparent via-white/10 to-transparent" />

@@ -1,6 +1,6 @@
 "use client"
 
-import GlassCard3D from "@/components/glass-card-3d"
+import FrameCard from "@/components/dashboard/frame-card"
 import { Trophy, Flag, Sparkles } from "lucide-react"
 
 const achievements = [
@@ -30,7 +30,7 @@ export default function AchievementsSection() {
         {achievements.map((a) => {
           const Icon = a.icon
           return (
-            <GlassCard3D key={a.title} variant="default" glowColor={a.tone}>
+            <FrameCard key={a.title}>
               <div className="flex items-start gap-4">
                 <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-white/10 border border-white/15">
                   <Icon className="h-5 w-5 text-white/85" />
@@ -40,7 +40,7 @@ export default function AchievementsSection() {
                   <p className="mt-2 text-white font-semibold text-sm leading-relaxed">{a.title}</p>
                 </div>
               </div>
-            </GlassCard3D>
+            </FrameCard>
           )
         })}
       </div>

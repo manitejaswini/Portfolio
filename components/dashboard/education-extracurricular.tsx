@@ -1,6 +1,6 @@
 "use client"
 
-import GlassCard3D from "@/components/glass-card-3d"
+import FrameCard from "@/components/dashboard/frame-card"
 import { GraduationCap, MapPin, Star } from "lucide-react"
 
 function TimelineDot({ color }: { color: "violet" | "emerald" }) {
@@ -39,7 +39,7 @@ export default function EducationAndExtraCurricularSection() {
                 <div className="absolute -left-1.5 top-0.5">
                   <TimelineDot color="violet" />
                 </div>
-                <GlassCard3D variant="default" glowColor="violet">
+                <FrameCard>
                   <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">School</p>
                   <p className="mt-2 text-white font-semibold text-sm md:text-base">
                     SACRED HEART MATRICULATION HIGHER SECONDARY SCHOOL
@@ -56,14 +56,14 @@ export default function EducationAndExtraCurricularSection() {
                       SSLC (100% pass)
                     </span>
                   </div>
-                </GlassCard3D>
+                </FrameCard>
               </div>
 
               <div className="relative">
                 <div className="absolute -left-1.5 top-0.5">
                   <TimelineDot color="emerald" />
                 </div>
-                <GlassCard3D variant="default" glowColor="emerald">
+                <FrameCard>
                   <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">College</p>
                   <p className="mt-2 text-white font-semibold text-sm md:text-base">
                     LOYOLA ICAM COLLEGE OF ENGINEERING AND TECHNOLOGY, CHENNAI
@@ -72,21 +72,19 @@ export default function EducationAndExtraCurricularSection() {
                     <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15 text-white/80 text-xs">
                       8.3 CGPA
                     </span>
-                    <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15 text-white/80 text-xs">
-                      Expected 2027
-                    </span>
+                    
                   </div>
-                </GlassCard3D>
+                </FrameCard>
               </div>
             </div>
           </div>
         </div>
 
         <div className="lg:col-span-5">
-          <GlassCard3D variant="subtle" glowColor="rose">
+          <FrameCard>
             <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">Extra Curricular</p>
             <div className="mt-4 flex flex-wrap gap-2">
-              {["Classical Dancer", "Fashion Designing", "Public Speaker", "Organizing Events"].map((item) => (
+              {[ "Public Speaker", "Organizing Events","Classical Dancer", "Fashion Designing"].map((item) => (
                 <span
                   key={item}
                   className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-white/85 text-xs"
@@ -96,7 +94,7 @@ export default function EducationAndExtraCurricularSection() {
                 </span>
               ))}
             </div>
-          </GlassCard3D>
+          </FrameCard>
         </div>
       </div>
 

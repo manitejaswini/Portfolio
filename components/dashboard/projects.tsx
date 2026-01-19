@@ -1,6 +1,6 @@
 "use client"
 
-import GlassCard3D from "@/components/glass-card-3d"
+import FrameCard from "@/components/dashboard/frame-card"
 import { Layers3, Shield, Sparkles, Mic } from "lucide-react"
 
 export default function ProjectsSection() {
@@ -16,10 +16,34 @@ export default function ProjectsSection() {
       </div>
 
       <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
-        <GlassCard3D variant="elevated" glowColor="violet">
+      <FrameCard>
           <div className="flex items-start justify-between gap-3">
             <div>
               <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">01</p>
+              <h3 className="mt-2 text-white text-lg font-semibold">ViVault</h3>
+            </div>
+            <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/10 border border-white/15">
+              <Shield className="h-5 w-5 text-amber-200" />
+            </span>
+          </div>
+          <p className="mt-3 text-white/80 text-sm leading-relaxed">
+            A DeFi application designed to securely manage and automate, crypto assets through an intuitive,
+            non-custodial interface.
+          </p>
+          <div className="mt-4 flex flex-wrap gap-2">
+            <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15 text-white/80 text-xs">DeFi</span>
+            <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15 text-white/80 text-xs">
+              Non-custodial
+            </span>
+            <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15 text-white/80 text-xs">
+              Automation
+            </span>
+          </div>
+        </FrameCard>
+        <FrameCard>
+          <div className="flex items-start justify-between gap-3">
+            <div>
+              <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">02</p>
               <h3 className="mt-2 text-white text-lg font-semibold">Traxc</h3>
             </div>
             <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/10 border border-white/15">
@@ -38,12 +62,12 @@ export default function ProjectsSection() {
               Cross-chain
             </span>
           </div>
-        </GlassCard3D>
+        </FrameCard>
 
-        <GlassCard3D variant="elevated" glowColor="ocean">
+        <FrameCard>
           <div className="flex items-start justify-between gap-3">
             <div>
-              <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">02</p>
+              <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">03</p>
               <h3 className="mt-2 text-white text-lg font-semibold">TrustMe</h3>
             </div>
             <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/10 border border-white/15">
@@ -63,12 +87,12 @@ export default function ProjectsSection() {
               Trading
             </span>
           </div>
-        </GlassCard3D>
+        </FrameCard>
 
-        <GlassCard3D variant="default" glowColor="emerald">
+        <FrameCard>
           <div className="flex items-start justify-between gap-3">
             <div>
-              <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">03</p>
+              <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">04</p>
               <h3 className="mt-2 text-white text-lg font-semibold">Smart India Hackathon</h3>
             </div>
             <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/10 border border-white/15">
@@ -90,32 +114,9 @@ export default function ProjectsSection() {
               Voice alerts
             </span>
           </div>
-        </GlassCard3D>
+        </FrameCard>
 
-        <GlassCard3D variant="default" glowColor="amber">
-          <div className="flex items-start justify-between gap-3">
-            <div>
-              <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">04</p>
-              <h3 className="mt-2 text-white text-lg font-semibold">ViVault</h3>
-            </div>
-            <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/10 border border-white/15">
-              <Shield className="h-5 w-5 text-amber-200" />
-            </span>
-          </div>
-          <p className="mt-3 text-white/80 text-sm leading-relaxed">
-            A DeFi application designed to securely manage and automate, crypto assets through an intuitive,
-            non-custodial interface.
-          </p>
-          <div className="mt-4 flex flex-wrap gap-2">
-            <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15 text-white/80 text-xs">DeFi</span>
-            <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15 text-white/80 text-xs">
-              Non-custodial
-            </span>
-            <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15 text-white/80 text-xs">
-              Automation
-            </span>
-          </div>
-        </GlassCard3D>
+        
       </div>
 
       <div className="mt-10 h-px w-full bg-gradient-to-r from-transparent via-white/10 to-transparent" />

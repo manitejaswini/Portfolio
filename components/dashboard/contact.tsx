@@ -1,6 +1,6 @@
 "use client"
 
-import GlassCard3D from "@/components/glass-card-3d"
+import FrameCard from "@/components/dashboard/frame-card"
 import { Phone, Mail, Github, ArrowUpRight, Linkedin } from "lucide-react"
 
 export default function ContactSection() {
@@ -16,7 +16,7 @@ export default function ContactSection() {
       </div>
 
       <div className="mt-6 grid grid-cols-1 gap-6 items-start">
-        <GlassCard3D variant="elevated" glowColor="emerald">
+        <FrameCard>
           <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">Reach out</p>
           <div className="mt-4 space-y-3">
               <a
@@ -66,7 +66,7 @@ export default function ContactSection() {
                 <ArrowUpRight className="h-4 w-4 text-white/70" />
               </a>
             </div>
-        </GlassCard3D>
+        </FrameCard>
       </div>
     </section>
   )

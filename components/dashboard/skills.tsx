@@ -1,15 +1,54 @@
 "use client"
 
-import GlassCard3D from "@/components/glass-card-3d"
-import { Mic, Users, Palette, Sparkles, Database } from "lucide-react"
+import FrameCard from "@/components/dashboard/frame-card"
+import { Database } from "lucide-react"
 
 const skillChips = [
-  { label: "Presentations and public speaking", icon: Mic, tone: "ocean" as const },
-  { label: "Teamwork and flexibility", icon: Users, tone: "emerald" as const },
-  { label: "UI/UX designing", icon: Palette, tone: "rose" as const },
-  { label: "Leadership capability", icon: Sparkles, tone: "violet" as const },
-  { label: "Classical Dancer", icon: Sparkles, tone: "amber" as const },
-  { label: "Fashion Designing", icon: Palette, tone: "indigo" as const },
+  {
+    label: "React",
+    logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
+    color: "#61DAFB",
+  },
+  {
+    label: "Next.js",
+    logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg",
+    color: "#000000",
+  },
+  {
+    label: "TypeScript",
+    logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg",
+    color: "#3178C6",
+  },
+  {
+    label: "Python",
+    logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+    color: "#3776AB",
+  },
+  {
+    label: "Java",
+    logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg",
+    color: "#ED8B00",
+  },
+  {
+    label: "Node.js",
+    logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg",
+    color: "#339933",
+  },
+  {
+    label: "Web3",
+    logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/ethereum/ethereum-original.svg",
+    color: "#627EEA",
+  },
+  {
+    label: "AI/ML",
+    logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg",
+    color: "#FF6F00",
+  },
+  {
+    label: "HTML/CSS",
+    logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg",
+    color: "#E34F26",
+  },
 ]
 
 export default function SkillsSection() {
@@ -26,27 +65,50 @@ export default function SkillsSection() {
 
       <div className="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
         <div className="lg:col-span-8">
-          <GlassCard3D variant="default" glowColor="indigo">
-            <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">Skill Stack</p>
-            <div className="mt-4 flex flex-wrap gap-2">
-              {skillChips.map((s) => {
-                const Icon = s.icon
-                return (
-                  <span
-                    key={s.label}
-                    className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-white/85 text-xs"
-                  >
-                    <Icon className="h-4 w-4 text-white/75" />
-                    {s.label}
-                  </span>
-                )
-              })}
+          <FrameCard>
+            <div className="relative">
+              <div className="pointer-events-none absolute inset-0 rounded-2xl bg-[radial-gradient(circle_at_15%_20%,rgba(99,102,241,0.18),transparent_32%),radial-gradient(circle_at_80%_10%,rgba(16,185,129,0.16),transparent_28%),radial-gradient(circle_at_60%_85%,rgba(244,114,182,0.16),transparent_32%)] opacity-90" />
+              <div className="relative">
+                <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">Skill Stack</p>
+                <div className="mt-4 flex flex-wrap gap-3">
+                  {skillChips.map((s) => {
+                    return (
+                      <span
+                        key={s.label}
+                        className="group inline-flex items-center gap-2.5 px-4 py-2.5 rounded-lg bg-white/10 border border-white/15 text-white/85 text-xs hover:bg-white/15 hover:border-white/25 transition-all duration-200"
+                      >
+                        <img
+                          src={s.logo}
+                          alt={s.label}
+                          width={24}
+                          height={24}
+                          loading="lazy"
+                          crossOrigin="anonymous"
+                          onError={(e) => {
+                            // Fallback to colored background if image fails
+                            const target = e.target as HTMLImageElement;
+                            target.style.display = 'none';
+                            const parent = target.parentElement;
+                            if (parent) {
+                              parent.style.backgroundColor = s.color + '20';
+                              parent.style.borderColor = s.color + '40';
+                            }
+                          }}
+                          className="h-6 w-6 object-contain opacity-100 group-hover:scale-110 transition-all duration-200 flex-shrink-0"
+                          style={{ minWidth: '24px', minHeight: '24px' }}
+                        />
+                        <span className="font-medium">{s.label}</span>
+                      </span>
+                    )
+                  })}
+                </div>
+              </div>
             </div>
-          </GlassCard3D>
+          </FrameCard>
         </div>
 
         <div className="lg:col-span-4">
-          <GlassCard3D variant="subtle" glowColor="ocean">
+          <FrameCard>
             <p className="text-white/60 text-[11px] tracking-[0.22em] uppercase">Databases</p>
             <div className="mt-4 space-y-3">
               <div className="flex items-start gap-3">
@@ -54,11 +116,11 @@ export default function SkillsSection() {
                   <Database className="h-4 w-4 text-sky-200" />
                 </span>
                 <p className="text-white/85 text-sm leading-relaxed">
-                  Supabase, Oracle, Firebase, etc
+                  Supabase, Oracle, Firebase, MySQL etc
                 </p>
               </div>
             </div>
-          </GlassCard3D>
+          </FrameCard>
         </div>
       </div>
 

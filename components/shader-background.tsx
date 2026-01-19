@@ -11,12 +11,12 @@ interface ShaderBackgroundProps {
 }
 
 const colorPresets = [
-  { name: "Violet", colors: ["#000000", "#8b5cf6", "#ffffff", "#1e1b4b"] },
-  { name: "Ocean", colors: ["#000000", "#0ea5e9", "#ffffff", "#0c4a6e"] },
-  { name: "Emerald", colors: ["#000000", "#10b981", "#ffffff", "#064e3b"] },
-  { name: "Rose", colors: ["#000000", "#f43f5e", "#ffffff", "#881337"] },
-  { name: "Amber", colors: ["#000000", "#f59e0b", "#ffffff", "#92400e"] },
-  { name: "Indigo", colors: ["#000000", "#6366f1", "#ffffff", "#312e81"] },
+  { name: "Violet", colors: ["#0b0426", "#8b5cf6", "#4c1d95", "#1e1b4b"] },
+  { name: "Ocean", colors: ["#021b2e", "#0ea5e9", "#1f3b4d", "#0c4a6e"] },
+  { name: "Emerald", colors: ["#041410", "#10b981", "#0f2f24", "#064e3b"] },
+  { name: "Rose", colors: ["#1a0409", "#f43f5e", "#3b0c1c", "#881337"] },
+  { name: "Amber", colors: ["#1b1002", "#f59e0b", "#3f2200", "#92400e"] },
+  { name: "Indigo", colors: ["#080b24", "#6366f1", "#1a1c4a", "#312e81"] },
 ]
 
 export default function ShaderBackground({ children }: ShaderBackgroundProps) {
@@ -85,6 +85,8 @@ export default function ShaderBackground({ children }: ShaderBackgroundProps) {
         colors={colorPresets[currentColorIndex].colors}
         speed={animationSpeed}
       />
+      {/* Dark overlay to stop bright blobs from bleeding through cards */}
+      <div className="absolute inset-0 bg-black/50 backdrop-blur-[1px] pointer-events-none" />
 
       <motion.button
         onClick={cycleColors}
